@@ -1,0 +1,1000 @@
+MIDSUMMER NIGHT'S STREAM — ACT I — COMPLETE
+READABLE TEN-CLIP BATCHES — RESTART AT CLIP 001
+Use the batch documents below for execution. Each contains the exact selected SING lines and production directions, with its own complete ending marker and next-batch link. Read the complete batch before rendering; use its provided text directly rather than reconstructing missing sections from public Shakespeare texts.
+Restart with BATCH 01 / CLIPS 001–010. Complete ten consecutive clips at a time; BATCH 20 contains the final three. Preserve the selected models, the established musical beat and the complete dialogue. Most renders should be around eight seconds; ten is a target; allow six to twelve, with twelve rare and only when absolutely necessary.
+BATCH 01 — CLIPS 001–010 — https://docs.google.com/document/d/1Jm3B8Jx4RZte_kBjOxoBLWjuHrnR4ipJTC6gpz2o-6U
+BATCH 02 — CLIPS 011–020 — https://docs.google.com/document/d/1tseEl7gaIvBRR4AdBW-dMtgW1swcraNLh65dQIPUyUQ
+BATCH 03 — CLIPS 021–030 — https://docs.google.com/document/d/1IedcnJZj0N5744zgp-XI3yb9KHuJyM-FpSCghVA9obQ
+BATCH 04 — CLIPS 031–040 — https://docs.google.com/document/d/1EqfjPaEof1zY_acnKr-KO-VEZsT3M_b8E8U55aYDuNg
+BATCH 05 — CLIPS 041–050 — https://docs.google.com/document/d/1z98QLyzUHQZ7pWbDjRN54xLR8zVEclxSWOyQ3y_mNHY
+BATCH 06 — CLIPS 051–060 — https://docs.google.com/document/d/1nfu9Nkr_76zJ6MITKgbE6zifq1cr26NIc-YGMTH0DpA
+BATCH 07 — CLIPS 061–070 — https://docs.google.com/document/d/1g28asqFRk7fSB0gq2AB_uwCLYcXqeOuDhxtFQfC6Xkg
+BATCH 08 — CLIPS 071–080 — https://docs.google.com/document/d/1Y8Lwbini-S180vMsNYK3EzTb6-7J0ZLQjRm5oQNHiMQ
+BATCH 09 — CLIPS 081–090 — https://docs.google.com/document/d/1U1ioqnxKYz4JOd6a7vz1ST2FQxexSX2QzTbre0rSshE
+BATCH 10 — CLIPS 091–100 — https://docs.google.com/document/d/1rfXrl1-wN4gXRGJ7lniztvsX1B976lET588P3B-kqXc
+BATCH 11 — CLIPS 101–110 — https://docs.google.com/document/d/19d0N4nVcv8DBgFZug2G62Eev_OXuJP6hNDtzulU2WU0
+BATCH 12 — CLIPS 111–120 — https://docs.google.com/document/d/1MeViFht6ZW6HGcdft5CGELcVWYq8rrlqocumZL2Pu_s
+BATCH 13 — CLIPS 121–130 — https://docs.google.com/document/d/1VHvWeSJRPL4O6nh1yvgftdXfFV2KjEeMaAkIwGdt6JE
+BATCH 14 — CLIPS 131–140 — https://docs.google.com/document/d/1mb-MHzGpl6rqrsRED-geqvqnJ7gpz_rUpug2k9EXYh4
+BATCH 15 — CLIPS 141–150 — https://docs.google.com/document/d/1gdf30h5r_GQkRl2xE6hX7R2HbT0eEoJDoTFfoWT85dY
+BATCH 16 — CLIPS 151–160 — https://docs.google.com/document/d/1NLgAiHhue5IKCZdDBeURCw0UArKIyD8Fw4D-k8d6cOc
+BATCH 17 — CLIPS 161–170 — https://docs.google.com/document/d/1YkgmydFrP_cpl8G3Un_DYNI0hZB0inqZ80-YxNfhlB4
+BATCH 18 — CLIPS 171–180 — https://docs.google.com/document/d/12QgJt2U1pAqx6PCMEXkiCnlTyC3aTOYezaYBcagiQ58
+BATCH 19 — CLIPS 181–190 — https://docs.google.com/document/d/17LHJ_8GfP_HYLV-GvoJgigYv8sGLe9NSPO_CsPBzUvM
+BATCH 20 — CLIPS 191–193 — https://docs.google.com/document/d/1_LuBbcb9UkRPn088PVx0a8-T2mTAtx3p4whbhdaASCQ
+William Shakespeare — complete Act I, Scenes I and II
+Production: Isekai Ryan
+ACTIVE SCOPE: ACT I ONLY • CLIPS 001–193 • 20 BATCHES • FINAL BATCH 3
+SOURCE AND PERFORMANCE
+The actor's name immediately before each SING line identifies the mouth that performs it. The six named mechanicals sing their ALL response together. All other listeners react without mouthing someone else's words. A slash / marks a printed line or phrase boundary and is not sung.
+Keep the selected Meta frame, established musical beat, voices and sung delivery. Most renders should be around eight seconds. Ten seconds is a planning target, never a fixed length. Renders may run six to twelve seconds; use twelve only rarely, when absolutely necessary. Fit the complete text and scene at the established singing pace. Do not omit, repeat, replace, accelerate or paraphrase words to reach a time target. Where a speech needs more than twelve seconds, continue into the next render at an original line or phrase boundary while preserving the same musical performance, singer and physical action. Individual timing notes are provisional targets, not measured audio durations.
+The numbered entries are consecutive parts of one continuous act. Work in batches of ten, with 3 entries in the final batch. A batch boundary does not start a new scene or song. Each clip begins where the preceding clip ends; any established 0.25-second DNA/wormhole seam stays within runtime and preserves the continuous performance, without black. Each individual render prompt includes its own FORCE FIRST MODEL instruction, numbered singer, actual character JPEG links and flexible timing note.
+BACKGROUND lines are the requested brief physical installation and fabrication actions inside that frame. The source's speakers, dialogue order, entrances and exits govern the drama. The long speeches remain complete. The maker works silently; he does not receive added dialogue. Carry the spoken nouns, actions and double meanings into visible tools, components, robot assembly, machinery, props or holograms while the existing construction continues. Use the selected 16:9 landscape presentation consistently. All selected character faces, hair, costumes and equipment follow their numbered JPEG blocks throughout the performance.
+CURRENT SELECTED CHARACTER SHEETS
+Six clean JPEG sheets: four characters maximum per sheet; the last sheet has two. The selected faces, body designs, costumes and equipment are retained.
+MIDSUMMER_CAST_01_04_ATHENIANS_A_CLEAN.jpg — https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk
+MIDSUMMER_CAST_05_08_ATHENIANS_B_CLEAN.jpg — https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk
+MIDSUMMER_CAST_09_12_FAIRIES_A_CLEAN.jpg — https://drive.google.com/file/d/1kPJNjrmq_nNKnNCRghDV0fJQ_i78DhUb/view?usp=drivesdk
+MIDSUMMER_CAST_13_16_FAIRIES_B_CLEAN.jpg — https://drive.google.com/file/d/1MaVEO6_4CUi5OThHtv8ojkTY_Muv5D8C/view?usp=drivesdk
+MIDSUMMER_CAST_17_20_MECHANICALS_A_CLEAN.jpg — https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk
+MIDSUMMER_CAST_21_22_MECHANICALS_B_CLEAN.jpg — https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk
+ACT I CAST
+01 THESEUS — Duke of Athens / Station Commander.
+02 HIPPOLYTA — Amazon Queen / Expedition Captain.
+03 EGEUS — Hermia’s father / Senior Administrator.
+04 HERMIA — loves Lysander / Relay Engineer.
+05 LYSANDER — loves Hermia / Field Engineer.
+06 DEMETRIUS — Egeus’s chosen suitor for Hermia / Security Officer.
+07 HELENA — loves Demetrius / Communications Specialist.
+08 PHILOSTRATE — Performance Coordinator; appears and exits silently in this act.
+17 NICK BOTTOM — weaver; first assigned Pyramus.
+18 PETER QUINCE — carpenter and director; initially assigns himself Thisbe’s father.
+19 FRANCIS FLUTE — bellows-mender; assigned Thisbe.
+20 TOM SNOUT — tinker; initially assigned Pyramus’s father.
+21 SNUG — joiner; assigned the Lion.
+22 ROBIN STARVELING — tailor; initially assigned Thisbe’s mother.
+There are 13 individual speaking characters in Act I. ALL is the existing six mechanicals together, not a new character. Their later Wall, Moonshine and Prologue roles on the concept sheet do not replace their initial assignments in this act. Keep every actor’s selected appearance and use the outfit/prop modules called for by the scene.
+The silent relay construction may use the selected fairy equipment.
+CONTINUOUS ACT I
+ACT I — SCENE I. Athens. A room in the Palace of Theseus
+STAGE — SHAKESPEARE: Enter Theseus, Hippolyta, Philostrate and Attendants.
+================================================================
+BATCH 01 — ACT I CLIPS 001–010
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 001
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Now, fair Hippolyta, our nuptial hour / Draws on apace; four happy days bring in”
+BACKGROUND: The maker seats the wedding-clock coupling; its four-day spindle turns while a construction arm holds the first solar-sail bracket against the rail.
+CLIP 002
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Another moon; but oh, methinks, how slow / This old moon wanes! She lingers my desires,”
+BACKGROUND: The lunar relay wanes beyond the window while the maker slowly advances the coupling's drag ring, holding the four-day clock mechanism back.
+CLIP 003
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Like to a step-dame or a dowager, / Long withering out a young man’s revenue.”
+BACKGROUND: An older authority hologram waits beside a shrinking revenue crystal and withering flower; the maker closes the wedding-clock housing as the solar-sail bracket seats.
+CLIP 004
+REFERENCE — FORCE FIRST MODEL. Singer: 02 HIPPOLYTA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HIPPOLYTA (she: SING): “Four days will quickly steep themselves in night; / Four nights will quickly dream away the time;”
+BACKGROUND: Hippolyta turns the four-position charging spindle; its crystal cells pass through the same repeating light-and-shadow cycle.
+CLIP 005
+REFERENCE — FORCE FIRST MODEL. Singer: 02 HIPPOLYTA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HIPPOLYTA (she: SING): “And then the moon, like to a silver bow / New bent in heaven, shall behold the night / Of our solemnities.”
+BACKGROUND: Workers bend a silver relay bow around its satellite mount, and Hippolyta closes the retaining latch.
+CLIP 006
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Go, Philostrate, / Stir up the Athenian youth to merriments; / Awake the pert and nimble spirit of mirth;”
+BACKGROUND: Philostrate takes the celebration control key as the maker connects a fairy relay's nimble servo assembly.
+CLIP 007
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Turn melancholy forth to funerals; / The pale companion is not for our pomp.”
+BACKGROUND: He carries the idle mourning-light module away from the wedding circuit and leaves its live celebration socket ready.
+STAGE — SHAKESPEARE: [Exit Philostrate.]
+CLIP 008
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Hippolyta, I woo’d thee with my sword, / And won thy love doing thee injuries;”
+BACKGROUND: Theseus removes the old sword-shaped command key from its service slot and lays it beside Hippolyta's equipment.
+CLIP 009
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “But I will wed thee in another key, / With pomp, with triumph, and with revelling.”
+BACKGROUND: He inserts the wedding circuit's differently keyed connector; the joined mechanism releases its celebration power.
+STAGE — SHAKESPEARE: Enter Egeus, Hermia, Lysander and Demetrius.
+CLIP 010
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “Happy be Theseus, our renownèd Duke!”
+BACKGROUND: Egeus enters carrying his administrative seal; the newly installed court receiver admits his transmission.
+================================================================
+BATCH 02 — ACT I CLIPS 011–020
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 011
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Thanks, good Egeus. What’s the news with thee?”
+BACKGROUND: Theseus turns the receiver toward Egeus while the maker finishes fastening its communication crystal.
+CLIP 012
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “Full of vexation come I, with complaint / Against my child, my daughter Hermia.”
+BACKGROUND: Egeus presents his administrative seal to Theseus and indicates Hermia as his daughter while the maker secures the court receiver.
+CLIP 013
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “Stand forth, Demetrius. My noble lord, / This man hath my consent to marry her.”
+BACKGROUND: Egeus calls Demetrius forward beside him and presents the stamped authorization seal to Theseus. Demetrius holds his own proposed coupling; Egeus handles only the administrative seal.
+CLIP 014
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “Stand forth, Lysander. And, my gracious Duke, / This man hath bewitch’d the bosom of my child.”
+BACKGROUND: Egeus addresses Theseus and calls Lysander to the opposite work station. Lysander carries the crystal paired with Hermia's; Egeus indicates him as the subject of the complaint.
+CLIP 015
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “Thou, thou, Lysander, thou hast given her rhymes, / And interchang’d love-tokens with my child.”
+BACKGROUND: Lysander and Hermia exchange their paired crystal tokens. Egeus points to that exchange as evidence while retaining his administrative seal; the lovers handle the love-tokens.
+CLIP 016
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “Thou hast by moonlight at her window sung, / With feigning voice, verses of feigning love;”
+BACKGROUND: A small stored serenade pattern continues through Lysander's window relay while Egeus points accusingly at its receiver.
+CLIP 017
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “And stol’n the impression of her fantasy / With bracelets of thy hair, rings, gauds, conceits,”
+BACKGROUND: Egeus unloads the exchanged trinket modules onto the bench and claims control of Hermia's connector. The maker keeps assembling the court's power rail as the complaint continues.
+CLIP 018
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “Knacks, trifles, nosegays, sweetmeats (messengers / Of strong prevailment in unharden’d youth) / With cunning hast thou filch’d my daughter’s heart,”
+BACKGROUND: Ongoing action, continued from the preceding clip: Egeus unloads the exchanged trinket modules onto the bench and claims control of Hermia's connector. The maker keeps assembling the court's power rail as the complaint continues.
+CLIP 019
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “Turn’d her obedience (which is due to me) / To stubborn harshness. And, my gracious Duke,”
+BACKGROUND: Ongoing action, continued from the preceding clip: Egeus unloads the exchanged trinket modules onto the bench and claims control of Hermia's connector. The maker keeps assembling the court's power rail as the complaint continues.
+CLIP 020
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “Be it so she will not here before your grace / Consent to marry with Demetrius, / I beg the ancient privilege of Athens:”
+BACKGROUND: Ongoing action, continued from the preceding clip: Egeus unloads the exchanged trinket modules onto the bench and claims control of Hermia's connector. The maker keeps assembling the court's power rail as the complaint continues.
+================================================================
+BATCH 03 — ACT I CLIPS 021–030
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 021
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “As she is mine I may dispose of her; / Which shall be either to this gentleman”
+BACKGROUND: He brings the administrative lock toward Hermia's service access, leaving Demetrius's authorized socket and the isolated berth beside it.
+CLIP 022
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “Or to her death, according to our law / Immediately provided in that case.”
+BACKGROUND: Ongoing action, continued from the preceding clip: He brings the administrative lock toward Hermia's service access, leaving Demetrius's authorized socket and the isolated berth beside it.
+CLIP 023
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “What say you, Hermia? Be advis’d, fair maid. / To you your father should be as a god;”
+BACKGROUND: Theseus presents the father's master key to Hermia while her own matching relay remains in her hand.
+CLIP 024
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “One that compos’d your beauties, yea, and one / To whom you are but as a form in wax”
+BACKGROUND: The maker presses a removable pattern into a soft fabrication mold; Egeus reaches toward the same mold's release control.
+CLIP 025
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “By him imprinted, and within his power / To leave the figure, or disfigure it.”
+BACKGROUND: Ongoing action, continued from the preceding clip: The maker presses a removable pattern into a soft fabrication mold; Egeus reaches toward the same mold's release control.
+CLIP 026
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Demetrius is a worthy gentleman.”
+BACKGROUND: Demetrius's approved coupling sits squarely in its polished mounting cradle.
+CLIP 027
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “So is Lysander.”
+BACKGROUND: Hermia places Lysander's equally sound coupling beside it and keeps her hand on the one she chooses.
+CLIP 028
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “In himself he is. / But in this kind, wanting your father’s voice, / The other must be held the worthier.”
+BACKGROUND: Theseus fits Egeus's authorization seal above Demetrius's otherwise matching connector.
+CLIP 029
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “I would my father look’d but with my eyes.”
+BACKGROUND: Hermia offers the feed from her optical viewer; it follows Lysander while her father's chosen viewer follows Demetrius.
+CLIP 030
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Rather your eyes must with his judgment look.”
+BACKGROUND: Theseus brings the father's command lead toward her viewer, but Hermia holds her own lens steady.
+================================================================
+BATCH 04 — ACT I CLIPS 031–040
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 031
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “I do entreat your Grace to pardon me. / I know not by what power I am made bold,”
+BACKGROUND: Hermia steps to the court's live communication socket and takes its speaking contact in her own hand.
+CLIP 032
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “Nor how it may concern my modesty / In such a presence here to plead my thoughts:”
+BACKGROUND: Ongoing action, continued from the preceding clip: Hermia steps to the court's live communication socket and takes its speaking contact in her own hand.
+CLIP 033
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “But I beseech your Grace that I may know / The worst that may befall me in this case, / If I refuse to wed Demetrius.”
+BACKGROUND: She indicates the administrative lock waiting beside Demetrius's coupling and asks Theseus to show its actual consequence.
+CLIP 034
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Either to die the death, or to abjure / For ever the society of men.”
+BACKGROUND: Theseus closes the paired-service gate and indicates the unpaired isolation berth beyond it.
+CLIP 035
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Therefore, fair Hermia, question your desires, / Know of your youth, examine well your blood,”
+BACKGROUND: The maker installs a single-occupant service pod while the court's shared circuits remain out of its reach; its isolated lamp faces the cold moonward wall.
+CLIP 036
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Whether, if you yield not to your father’s choice,”
+BACKGROUND: Ongoing action, continued from the preceding clip: The maker installs a single-occupant service pod while the court's shared circuits remain out of its reach; its isolated lamp faces the cold moonward wall.
+CLIP 037
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “You can endure the livery of a nun, / For aye to be in shady cloister mew’d,”
+BACKGROUND: Ongoing action, continued from the preceding clip: The maker installs a single-occupant service pod while the court's shared circuits remain out of its reach; its isolated lamp faces the cold moonward wall.
+CLIP 038
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “To live a barren sister all your life, / Chanting faint hymns to the cold fruitless moon.”
+BACKGROUND: Ongoing action, continued from the preceding clip: The maker installs a single-occupant service pod while the court's shared circuits remain out of its reach; its isolated lamp faces the cold moonward wall.
+CLIP 039
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Thrice-blessèd they that master so their blood / To undergo such maiden pilgrimage, / But earthlier happy is the rose distill’d”
+BACKGROUND: A flowering habitat module is offered either a shared living connection or a sealed, unpaired stand; the maker leaves both fittings visible.
+CLIP 040
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Than that which, withering on the virgin thorn, / Grows, lives, and dies, in single blessedness.”
+BACKGROUND: Ongoing action, continued from the preceding clip: A flowering habitat module is offered either a shared living connection or a sealed, unpaired stand; the maker leaves both fittings visible.
+================================================================
+BATCH 05 — ACT I CLIPS 041–050
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 041
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “So will I grow, so live, so die, my lord, / Ere I will yield my virgin patent up”
+BACKGROUND: Hermia keeps the intact commissioning seal on her own connector and refuses to seat it in Demetrius's assigned mount.
+CLIP 042
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “Unto his lordship, whose unwishèd yoke / My soul consents not to give sovereignty.”
+BACKGROUND: Ongoing action, continued from the preceding clip: Hermia keeps the intact commissioning seal on her own connector and refuses to seat it in Demetrius's assigned mount.
+CLIP 043
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Take time to pause; and by the next new moon / The sealing-day betwixt my love and me”
+BACKGROUND: Theseus sets the deadline ring on the moon-clock and leaves the choice of coupling or isolated berth before Hermia.
+CLIP 044
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “For everlasting bond of fellowship, / Upon that day either prepare to die / For disobedience to your father’s will,”
+BACKGROUND: Ongoing action, continued from the preceding clip: Theseus sets the deadline ring on the moon-clock and leaves the choice of coupling or isolated berth before Hermia.
+CLIP 045
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Or else to wed Demetrius, as he would, / Or on Diana’s altar to protest / For aye austerity and single life.”
+BACKGROUND: Ongoing action, continued from the preceding clip: Theseus sets the deadline ring on the moon-clock and leaves the choice of coupling or isolated berth before Hermia.
+CLIP 046
+REFERENCE — FORCE FIRST MODEL. Singer: 06 DEMETRIUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+DEMETRIUS (he: SING): “Relent, sweet Hermia; and, Lysander, yield / Thy crazèd title to my certain right.”
+BACKGROUND: Demetrius presents his authorized mating connector and gestures for Lysander to move aside.
+CLIP 047
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “You have her father’s love, Demetrius. / Let me have Hermia’s. Do you marry him.”
+BACKGROUND: Lysander offers Egeus's approval seal directly to Demetrius, leaving Hermia's own paired lead in his other hand.
+CLIP 048
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “Scornful Lysander, true, he hath my love; / And what is mine my love shall render him;”
+BACKGROUND: Egeus takes Demetrius's connector and endorses it again with the same administrative seal.
+CLIP 049
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “And she is mine, and all my right of her / I do estate unto Demetrius.”
+BACKGROUND: He tries to route Hermia's unjoined lead through that seal, but she keeps hold of its free end.
+CLIP 050
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “I am, my lord, as well deriv’d as he, / As well possess’d; my love is more than his;”
+BACKGROUND: Lysander lays his own matching-specification coupling beside Demetrius's and opens its sound, working contacts.
+================================================================
+BATCH 06 — ACT I CLIPS 051–060
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 051
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “My fortunes every way as fairly rank’d, / If not with vantage, as Demetrius’;”
+BACKGROUND: The two modules balance equally on the maker's calibration stand; Hermia's crystal answers only Lysander's offered link.
+CLIP 052
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “And, which is more than all these boasts can be, / I am belov’d of beauteous Hermia.”
+BACKGROUND: Ongoing action, continued from the preceding clip: The two modules balance equally on the maker's calibration stand; Hermia's crystal answers only Lysander's offered link.
+CLIP 053
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “Why should not I then prosecute my right? / Demetrius, I’ll avouch it to his head, / Made love to Nedar’s daughter, Helena,”
+BACKGROUND: Lysander brings Helena's earlier paired token into the comparison, exposing the discarded connection associated with Demetrius.
+CLIP 054
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “And won her soul; and she, sweet lady, dotes, / Devoutly dotes, dotes in idolatry, / Upon this spotted and inconstant man.”
+BACKGROUND: Ongoing action, continued from the preceding clip: Lysander brings Helena's earlier paired token into the comparison, exposing the discarded connection associated with Demetrius.
+CLIP 055
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “I must confess that I have heard so much, / And with Demetrius thought to have spoke thereof;”
+BACKGROUND: Theseus finds Helena's neglected token behind the busy wedding controls and recognizes its prior matching contact.
+CLIP 056
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “But, being over-full of self-affairs, / My mind did lose it.—But, Demetrius, come, / And come, Egeus; you shall go with me.”
+BACKGROUND: He closes the crowded celebration panel and beckons Demetrius and Egeus toward a quieter service junction.
+CLIP 057
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “I have some private schooling for you both.— / For you, fair Hermia, look you arm yourself”
+BACKGROUND: The maker fits the isolated berth's final access plate as Theseus points Hermia back toward the father's unyielding lock.
+CLIP 058
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “To fit your fancies to your father’s will, / Or else the law of Athens yields you up”
+BACKGROUND: Ongoing action, continued from the preceding clip: The maker fits the isolated berth's final access plate as Theseus points Hermia back toward the father's unyielding lock.
+CLIP 059
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “(Which by no means we may extenuate) / To death, or to a vow of single life.”
+BACKGROUND: Ongoing action, continued from the preceding clip: The maker fits the isolated berth's final access plate as Theseus points Hermia back toward the father's unyielding lock.
+CLIP 060
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Come, my Hippolyta. What cheer, my love? / Demetrius and Egeus, go along; / I must employ you in some business”
+BACKGROUND: Theseus takes Hippolyta's hand and leads the court party along the commissioned power rail, leaving the lovers beside their loose coupling.
+================================================================
+BATCH 07 — ACT I CLIPS 061–070
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 061
+REFERENCE — FORCE FIRST MODEL. Singer: 01 THESEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+THESEUS (he: SING): “Against our nuptial, and confer with you / Of something nearly that concerns yourselves.”
+BACKGROUND: Ongoing action, continued from the preceding clip: Theseus takes Hippolyta's hand and leads the court party along the commissioned power rail, leaving the lovers beside their loose coupling.
+CLIP 062
+REFERENCE — FORCE FIRST MODEL. Singer: 03 EGEUS. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+EGEUS (he: SING): “With duty and desire we follow you.”
+BACKGROUND: Egeus carries the administrative seal after Theseus, with Demetrius's authorized module alongside it.
+STAGE — SHAKESPEARE: [Exeunt all but Lysander and Hermia.]
+CLIP 063
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “How now, my love? Why is your cheek so pale? / How chance the roses there do fade so fast?”
+BACKGROUND: Lysander turns from the departing court toward Hermia; a pale flower-shaped indicator droops beside her unsettled relay.
+CLIP 064
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “Belike for want of rain, which I could well / Beteem them from the tempest of my eyes.”
+BACKGROUND: Hermia's unsteady hand tips the little coolant cup; droplets reach the flower sensor and its dim petals stir.
+CLIP 065
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “Ay me! For aught that I could ever read,”
+BACKGROUND: Lysander threads their paired cable through the station lattice; every apparently straight run encounters another awkward bend.
+CLIP 066
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “Could ever hear by tale or history, / The course of true love never did run smooth.”
+BACKGROUND: Ongoing action, continued from the preceding clip: Lysander threads their paired cable through the station lattice; every apparently straight run encounters another awkward bend.
+CLIP 067
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “But either it was different in blood—”
+BACKGROUND: He compares two family-stamped connector housings whose matching live contacts are blocked by different external collars.
+CLIP 068
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “O cross! Too high to be enthrall’d to low.”
+BACKGROUND: Hermia reaches from the high mounting point toward the low socket; the crossed cable is just too short to join them.
+CLIP 069
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “Or else misgraffèd in respect of years—”
+BACKGROUND: Lysander turns an old fitting beside a newer matching mount, finding their external service collars mismatched again.
+CLIP 070
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “O spite! Too old to be engag’d to young.”
+BACKGROUND: Hermia tests the misplaced collars against each other and sets the age-worn one back beside the new fixture.
+================================================================
+BATCH 08 — ACT I CLIPS 071–080
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 071
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “Or else it stood upon the choice of friends—”
+BACKGROUND: Lysander finds an otherwise sound joint held shut by a third party's approval clasp.
+CLIP 072
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “O hell! to choose love by another’s eyes!”
+BACKGROUND: Hermia removes the borrowed viewing attachment and steadies her own lens over Lysander's connector.
+CLIP 073
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “Or, if there were a sympathy in choice, / War, death, or sickness did lay siege to it,”
+BACKGROUND: They briefly join the live leads; a sudden interference pulse flashes through the lattice, throwing a crystal shadow across the moonlit rail.
+CLIP 074
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “Making it momentany as a sound, / Swift as a shadow, short as any dream, / Brief as the lightning in the collied night”
+BACKGROUND: Ongoing action, continued from the preceding clip: They briefly join the live leads; a sudden interference pulse flashes through the lattice, throwing a crystal shadow across the moonlit rail.
+CLIP 075
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “That, in a spleen, unfolds both heaven and earth, / And, ere a man hath power to say, ‘Behold!’”
+BACKGROUND: Ongoing action, continued from the preceding clip: They briefly join the live leads; a sudden interference pulse flashes through the lattice, throwing a crystal shadow across the moonlit rail.
+CLIP 076
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “The jaws of darkness do devour it up: / So quick bright things come to confusion.”
+BACKGROUND: The unlatched contact drops out and the momentary brilliance vanishes, leaving the two loose leads in their hands.
+CLIP 077
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “If then true lovers have ever cross’d, / It stands as an edict in destiny.”
+BACKGROUND: Hermia finds the same obstructing approval clasp repeated on the next station junction.
+CLIP 078
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “Then let us teach our trial patience, / Because it is a customary cross,”
+BACKGROUND: The lovers patiently align their separate contacts while the maker seats the joint's slow, delicate retaining pin.
+CLIP 079
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “As due to love as thoughts and dreams and sighs, / Wishes and tears, poor fancy’s followers.”
+BACKGROUND: Ongoing action, continued from the preceding clip: The lovers patiently align their separate contacts while the maker seats the joint's slow, delicate retaining pin.
+CLIP 080
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “A good persuasion; therefore, hear me, Hermia. / I have a widow aunt, a dowager / Of great revenue, and she hath no child.”
+BACKGROUND: Lysander opens a stored route crystal showing his aunt's remote habitation socket beyond the court's service ring.
+================================================================
+BATCH 09 — ACT I CLIPS 081–090
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 081
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “From Athens is her house remote seven leagues, / And she respects me as her only son.”
+BACKGROUND: He joins seven small route segments across the bench, ending at the distant household receiver.
+CLIP 082
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “There, gentle Hermia, may I marry thee, / And to that place the sharp Athenian law”
+BACKGROUND: He passes Hermia the matching destination key and identifies the unmonitored route out through the station's night gate.
+CLIP 083
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “Cannot pursue us. If thou lovest me then, / Steal forth thy father’s house tomorrow night;”
+BACKGROUND: Ongoing action, continued from the preceding clip: He passes Hermia the matching destination key and identifies the unmonitored route out through the station's night gate.
+CLIP 084
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “And in the wood, a league without the town / (Where I did meet thee once with Helena”
+BACKGROUND: Lysander fits a waiting beacon to the branched relay beyond the town ring and leaves its partner contact open for Hermia.
+CLIP 085
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “To do observance to a morn of May), / There will I stay for thee.”
+BACKGROUND: Ongoing action, continued from the preceding clip: Lysander fits a waiting beacon to the branched relay beyond the town ring and leaves its partner contact open for Hermia.
+CLIP 086
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “My good Lysander! / I swear to thee by Cupid’s strongest bow, / By his best arrow with the golden head,”
+BACKGROUND: Hermia brings her own key to his offered route crystal and closes their shared rendezvous clasp; the same connection holds through her complete vow.
+CLIP 087
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “By the simplicity of Venus’ doves, / By that which knitteth souls and prospers loves,”
+BACKGROUND: Ongoing action, continued from the preceding clip: Hermia brings her own key to his offered route crystal and closes their shared rendezvous clasp; the same connection holds through her complete vow.
+CLIP 088
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “And by that fire which burn’d the Carthage queen / When the false Trojan under sail was seen,”
+BACKGROUND: Ongoing action, continued from the preceding clip: Hermia brings her own key to his offered route crystal and closes their shared rendezvous clasp; the same connection holds through her complete vow.
+CLIP 089
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “By all the vows that ever men have broke / (In number more than ever women spoke),”
+BACKGROUND: Ongoing action, continued from the preceding clip: Hermia brings her own key to his offered route crystal and closes their shared rendezvous clasp; the same connection holds through her complete vow.
+CLIP 090
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “In that same place thou hast appointed me, / Tomorrow truly will I meet with thee.”
+BACKGROUND: Ongoing action, continued from the preceding clip: Hermia brings her own key to his offered route crystal and closes their shared rendezvous clasp; the same connection holds through her complete vow.
+================================================================
+BATCH 10 — ACT I CLIPS 091–100
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 091
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “Keep promise, love. Look, here comes Helena.”
+BACKGROUND: Lysander keeps their paired route crystal between his hands as Helena approaches the junction.
+STAGE — SHAKESPEARE: Enter Helena.
+CLIP 092
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “God speed fair Helena! Whither away?”
+BACKGROUND: Hermia turns from the secret route to greet Helena beside the still-unfinished relay rail.
+CLIP 093
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “Call you me fair? That fair again unsay. / Demetrius loves your fair. O happy fair!”
+BACKGROUND: Helena brings her unpaired token beside Hermia's answering crystal and sees their different responses.
+CLIP 094
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “Your eyes are lode-stars and your tongue’s sweet air / More tuneable than lark to shepherd’s ear, / When wheat is green, when hawthorn buds appear.”
+BACKGROUND: She compares Hermia's optical viewer with the court's working navigation lens while the maker tunes a small voice receiver.
+CLIP 095
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “Sickness is catching. O were favour so, / Yours would I catch, fair Hermia, ere I go.”
+BACKGROUND: Helena holds her own unpaired receiver near Hermia's successful link, hoping its steady response will transfer across.
+CLIP 096
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “My ear should catch your voice, my eye your eye, / My tongue should catch your tongue’s sweet melody.”
+BACKGROUND: She aligns her ear receiver, eye lens and voice contact with Hermia's equipment, but the matching identity remains Hermia's.
+CLIP 097
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “Were the world mine, Demetrius being bated, / The rest I’d give to be to you translated.”
+BACKGROUND: Helena offers a whole rack of spare tokens for the one connection Demetrius is following.
+CLIP 098
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “O, teach me how you look, and with what art / You sway the motion of Demetrius’ heart!”
+BACKGROUND: She studies the routing tool at Hermia's hand, where a slight turn makes the remote heart-shaped indicator answer.
+CLIP 099
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “I frown upon him, yet he loves me still.”
+BACKGROUND: Hermia turns her receiver away; Demetrius's attached tracking contact continues following its motion.
+CLIP 100
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “O that your frowns would teach my smiles such skill!”
+BACKGROUND: Helena tries the same adjustment on her own viewer, and its unpaired contact remains idle.
+================================================================
+BATCH 11 — ACT I CLIPS 101–110
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 101
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “I give him curses, yet he gives me love.”
+BACKGROUND: Hermia pushes the unwanted lead aside, only for its spring-loaded contact to return toward her socket.
+CLIP 102
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “O that my prayers could such affection move!”
+BACKGROUND: Helena offers her properly aligned connector to the same lead; it still reaches past her toward Hermia.
+CLIP 103
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “The more I hate, the more he follows me.”
+BACKGROUND: Hermia carries the persistent tracking lead farther away, drawing its following joint after her.
+CLIP 104
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “The more I love, the more he hateth me.”
+BACKGROUND: Helena follows its retreating mount with her own ready connector, increasing the distance to its target.
+CLIP 105
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “His folly, Helena, is no fault of mine.”
+BACKGROUND: Hermia holds up her empty hands while the unwanted tracking module continues its own stubborn motion.
+CLIP 106
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “None but your beauty; would that fault were mine!”
+BACKGROUND: Helena brings her viewer beside Hermia's and studies the difference between the two answering identity crystals.
+CLIP 107
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “Take comfort: he no more shall see my face; / Lysander and myself will fly this place.”
+BACKGROUND: Hermia and Lysander secure their departure keys to the same hidden route line.
+CLIP 108
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “Before the time I did Lysander see, / Seem’d Athens as a paradise to me.”
+BACKGROUND: Hermia touches the court's once-familiar habitat rail and remembers how easily she used to join its stations.
+CLIP 109
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “O, then, what graces in my love do dwell, / That he hath turn’d a heaven into hell!”
+BACKGROUND: The obstructing administrative clasp now holds that same welcoming gate shut; her chosen route leads beyond it.
+CLIP 110
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “Helen, to you our minds we will unfold: / Tomorrow night, when Phoebe doth behold”
+BACKGROUND: Lysander unfolds the night-route lattice for Helena; the moonward reflector and dew-fed habitat glass mark the concealed gate.
+================================================================
+BATCH 12 — ACT I CLIPS 111–120
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 111
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “Her silver visage in the watery glass, / Decking with liquid pearl the bladed grass”
+BACKGROUND: Ongoing action, continued from the preceding clip: Lysander unfolds the night-route lattice for Helena; the moonward reflector and dew-fed habitat glass mark the concealed gate.
+CLIP 112
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “(A time that lovers’ flights doth still conceal), / Through Athens’ gates have we devis’d to steal.”
+BACKGROUND: Ongoing action, continued from the preceding clip: Lysander unfolds the night-route lattice for Helena; the moonward reflector and dew-fed habitat glass mark the concealed gate.
+CLIP 113
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “And in the wood where often you and I / Upon faint primrose beds were wont to lie,”
+BACKGROUND: Hermia joins their remote rendezvous beacon to the familiar garden relay, continuing the route beyond the court's jurisdiction.
+CLIP 114
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “Emptying our bosoms of their counsel sweet, / There my Lysander and myself shall meet,”
+BACKGROUND: Ongoing action, continued from the preceding clip: Hermia joins their remote rendezvous beacon to the familiar garden relay, continuing the route beyond the court's jurisdiction.
+CLIP 115
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “And thence from Athens turn away our eyes, / To seek new friends and stranger companies.”
+BACKGROUND: Ongoing action, continued from the preceding clip: Hermia joins their remote rendezvous beacon to the familiar garden relay, continuing the route beyond the court's jurisdiction.
+CLIP 116
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “Farewell, sweet playfellow. Pray thou for us, / And good luck grant thee thy Demetrius!”
+BACKGROUND: She places Helena's neglected love-token gently back in her hand and releases her friend's service clasp.
+CLIP 117
+REFERENCE — FORCE FIRST MODEL. Singer: 04 HERMIA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HERMIA (she: SING): “Keep word, Lysander. We must starve our sight / From lovers’ food, till morrow deep midnight.”
+BACKGROUND: Hermia closes the two lovers' route lamps until their appointed midnight meeting, leaving the concealed link intact.
+CLIP 118
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “I will, my Hermia.”
+BACKGROUND: Lysander fastens his matching key to its waiting cord as Hermia departs.
+STAGE — SHAKESPEARE: [Exit Hermia.]
+CLIP 119
+REFERENCE — FORCE FIRST MODEL. Singer: 05 LYSANDER. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+LYSANDER (he: SING): “Helena, adieu. / As you on him, Demetrius dote on you!”
+BACKGROUND: He returns Helena's loose token and follows Hermia, leaving Helena beside the court's still-connected communication socket.
+STAGE — SHAKESPEARE: [Exit Lysander.]
+CLIP 120
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “How happy some o’er other some can be! / Through Athens I am thought as fair as she.”
+BACKGROUND: Helena compares her silent receiver with the two lovers' answering route crystals disappearing along the corridor.
+================================================================
+BATCH 13 — ACT I CLIPS 121–130
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 121
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “But what of that? Demetrius thinks not so; / He will not know what all but he do know.”
+BACKGROUND: She tests her own contact against a calibrated socket; the hardware works, but Demetrius's tracking lead still seeks Hermia.
+CLIP 122
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “And as he errs, doting on Hermia’s eyes, / So I, admiring of his qualities.”
+BACKGROUND: Helena straightens the old token Demetrius once paired with hers, handling it as carefully as a working promise.
+CLIP 123
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “Things base and vile, holding no quantity, / Love can transpose to form and dignity.”
+BACKGROUND: The maker's fabricator casts a plain stored pattern into a polished crystal housing while Helena watches its change of outward form.
+CLIP 124
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “Love looks not with the eyes, but with the mind; / And therefore is wing’d Cupid painted blind.”
+BACKGROUND: A winged tracking module lowers its optical hood and chooses a stored attraction pattern instead of the visible face before it.
+CLIP 125
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “Nor hath love’s mind of any judgment taste. / Wings, and no eyes, figure unheedy haste.”
+BACKGROUND: The hooded module hurries along its track toward the wrong socket; the maker catches its moving wing bracket before it collides.
+CLIP 126
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “And therefore is love said to be a child, / Because in choice he is so oft beguil’d.”
+BACKGROUND: The inexperienced tracking mechanism selects the first answering signal, leaving an equally sound partner connector behind.
+CLIP 127
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “As waggish boys in game themselves forswear, / So the boy Love is perjur’d everywhere.”
+BACKGROUND: Its repeated little false locks collect on the diagnostic rail while Helena turns over Demetrius's abandoned promise token.
+CLIP 128
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “For, ere Demetrius look’d on Hermia’s eyne, / He hail’d down oaths that he was only mine;”
+BACKGROUND: She restores that older token to her receiver, and its once-matched contacts line up exactly before the current route overrides them.
+CLIP 129
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “And when this hail some heat from Hermia felt, / So he dissolv’d, and showers of oaths did melt.”
+BACKGROUND: Warmth from the nearby service lamp softens the token's wax-like authorization seal until the promised connection slips loose.
+CLIP 130
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “I will go tell him of fair Hermia’s flight. / Then to the wood will he tomorrow night”
+BACKGROUND: Helena seats a message crystal in the court transmitter and loads the route Hermia has entrusted to her.
+================================================================
+BATCH 14 — ACT I CLIPS 131–140
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 131
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “Pursue her; and for this intelligence / If I have thanks, it is a dear expense.”
+BACKGROUND: Ongoing action, continued from the preceding clip: Helena seats a message crystal in the court transmitter and loads the route Hermia has entrusted to her.
+CLIP 132
+REFERENCE — FORCE FIRST MODEL. Singer: 07 HELENA. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1A6kT9xVJXDy_JpktinAre0b4OazYzLc9/view?usp=drivesdk ; https://drive.google.com/file/d/12HkMoHLRiW84W72-XEoiKw7In81VWsx0/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+HELENA (she: SING): “But herein mean I to enrich my pain, / To have his sight thither and back again.”
+BACKGROUND: She follows the transmitted beacon toward Demetrius's receiver, carrying her own still-unpaired token into the same night route.
+STAGE — SHAKESPEARE: [Exit Helena.]
+ACT I — SCENE II. The Same. A Room in a Cottage
+STAGE — SHAKESPEARE: Enter Quince, Snug, Bottom, Flute, Snout  and Starveling.
+CLIP 133
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “Is all our company here?”
+BACKGROUND: Quince gathers all six craftspeople around the android's unfinished assembly cradle and counts the occupied tool stations.
+CLIP 134
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “You were best to call them generally, man by man, according to the scrip.”
+BACKGROUND: Bottom feeds the crew's programming ribbon toward the fabricator and points to the separate service docks waiting for each worker.
+CLIP 135
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “Here is the scroll of every man’s name, / which is thought fit through all Athens,”
+BACKGROUND: Quince unrolls the full copper-circuit roster and connects its end to the wedding theatre's waiting controller.
+CLIP 136
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “to play in our interlude before the Duke and Duchess, / on his wedding-day at night.”
+BACKGROUND: Ongoing action, continued from the preceding clip: Quince unrolls the full copper-circuit roster and connects its end to the wedding theatre's waiting controller.
+CLIP 137
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “First, good Peter Quince, say what the play treats on; / then read the names of the actors;”
+BACKGROUND: Bottom opens the theatre's story module before Quince has finished connecting the actors' individual job sockets.
+CLIP 138
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “and so grow to a point.”
+BACKGROUND: He impatiently brings the loose leads toward one pointed terminal; Quince keeps the roster straight in his other hand.
+CLIP 139
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “Marry, our play is The most lamentable comedy and most cruel death of Pyramus and Thisbe.”
+BACKGROUND: Quince presents the two-lover mechanism and tests its tragic shutdown; both little stage figures collapse together.
+CLIP 140
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “A very good piece of work, I assure you, and a merry.”
+BACKGROUND: Bottom praises the machine just as its two supposedly tragic figures spring cheerfully upright on the reset catches. He spreads the craft crew along the workbench, each still carrying the tool of his own trade.
+================================================================
+BATCH 15 — ACT I CLIPS 141–150
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 141
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “Now, good Peter Quince, call forth your actors by the scroll. / Masters, spread yourselves.”
+BACKGROUND: Ongoing action, continued from the preceding clip: Bottom praises the machine just as its two supposedly tragic figures spring cheerfully upright on the reset catches. He spreads the craft crew along the workbench, each still carrying the tool of his own trade.
+CLIP 142
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “Answer, as I call you. / Nick Bottom, the weaver.”
+BACKGROUND: Quince calls Bottom to the gold-filament winding station and offers him the first actor's service contact.
+CLIP 143
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “Ready. / Name what part I am for, and proceed.”
+BACKGROUND: Bottom steps forward with a spare interchangeable part and points to the waiting costume mount on his own work outfit.
+CLIP 144
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “You, Nick Bottom, are set down for Pyramus.”
+BACKGROUND: Quince fits the Pyramus role cartridge to Bottom's costume controller without changing the man underneath.
+CLIP 145
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “What is Pyramus—a lover, or a tyrant?”
+BACKGROUND: Bottom compares a welcoming greeting hand with an imperious command gauntlet, wondering which one belongs to the part.
+CLIP 146
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “A lover, that kills himself most gallantly for love.”
+BACKGROUND: Quince demonstrates the stage lover's grand shutdown catch; the little mechanism falls back and then waits for reset.
+CLIP 147
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “That will ask some tears in the true performing of it. / If I do it, let the audience look to their eyes.”
+BACKGROUND: Bottom opens the theatre's tear-water dispenser; several absurdly large drops gather over its audience-side lens.
+CLIP 148
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “I will move storms; / I will condole in some measure. / To the rest—yet my chief humour is for a tyrant.”
+BACKGROUND: He pumps the rehearsal bellows into a small artificial storm, then reaches for the command gauntlet again.
+CLIP 149
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “I could play Ercles rarely, or a part to tear a cat in, to make all split.”
+BACKGROUND: Bottom spreads his arms over an overambitious assembly jig; its loosely fitted scenic joints separate dramatically under the test.
+CLIP 150
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “The raging rocks / And shivering shocks / Shall break the locks / Of prison gates,”
+BACKGROUND: The rocking rehearsal rig shakes its gate latches while the maker braces the supports and steadies the moving light carriage through Bottom's complete verse.
+================================================================
+BATCH 16 — ACT I CLIPS 151–160
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 151
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “And Phibbus’ car / Shall shine from far, / And make and mar / The foolish Fates.”
+BACKGROUND: Ongoing action, continued from the preceding clip: The rocking rehearsal rig shakes its gate latches while the maker braces the supports and steadies the moving light carriage through Bottom's complete verse.
+CLIP 152
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “This was lofty. / Now name the rest of the players. / This is Ercles’ vein, a tyrant’s vein;”
+BACKGROUND: Bottom lifts the completed gauntlet high above the little theatre, then impatiently points Quince back toward the uncalled workers.
+CLIP 153
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “a lover is more condoling.”
+BACKGROUND: He replaces the gauntlet with the gentler greeting-hand module and gives its theatrical lover a mournful little bow.
+CLIP 154
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “Francis Flute, the bellows-mender.”
+BACKGROUND: Quince calls Flute to the airflow service dock, where a repaired bellows unit waits beside his tools.
+CLIP 155
+REFERENCE — FORCE FIRST MODEL. Singer: 19 FRANCIS FLUTE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+FRANCIS FLUTE (he: SING): “Here, Peter Quince.”
+BACKGROUND: Flute answers with his own visible mouth while lifting the bellows coupling from its work holder.
+CLIP 156
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “Flute, you must take Thisbe on you.”
+BACKGROUND: Quince brings the detachable Thisbe costume module to Flute's existing actor mount.
+CLIP 157
+REFERENCE — FORCE FIRST MODEL. Singer: 19 FRANCIS FLUTE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+FRANCIS FLUTE (he: SING): “What is Thisbe? / A wandering knight?”
+BACKGROUND: The costume projector initially produces a wandering knight's armor over Flute's work clothes.
+CLIP 158
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “It is the lady that Pyramus must love.”
+BACKGROUND: Quince exchanges the knight cartridge for Thisbe's outfit cartridge and keeps Flute's own face as its tracking source.
+CLIP 159
+REFERENCE — FORCE FIRST MODEL. Singer: 19 FRANCIS FLUTE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+FRANCIS FLUTE (he: SING): “Nay, faith, let not me play a woman. / I have a beard coming.”
+BACKGROUND: The Flute feels the stubble grown during his workshop shift and looks doubtfully at the offered mask attachment.
+CLIP 160
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “That’s all one. / You shall play it in a mask, and you may speak as small as you will.”
+BACKGROUND: Quince demonstrates the removable mask and its adjustable voice aperture on Flute's unchanged costume mount.
+================================================================
+BATCH 17 — ACT I CLIPS 161–170
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 161
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “And I may hide my face, let me play Thisbe too. / I’ll speak in a monstrous little voice;”
+BACKGROUND: Bottom reaches for the spare Thisbe mask while still holding his own Pyramus cartridge.
+CLIP 162
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “‘Thisne, Thisne!’—‘Ah, Pyramus, my lover dear! / thy Thisbe dear! / and lady dear!’”
+BACKGROUND: He tests both theatre lovers' little costume apertures himself, alternately lifting their attachments while his own face remains the singer.
+CLIP 163
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “No, no, you must play Pyramus; / and, Flute, you Thisbe.”
+BACKGROUND: Quince retrieves the extra mask from Bottom and hands the Thisbe attachment back to Flute.
+CLIP 164
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “Well, proceed.”
+BACKGROUND: Bottom settles into his assigned Pyramus mount and waits impatiently for the rest of the roster.
+CLIP 165
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “Robin Starveling, the tailor.”
+BACKGROUND: Quince calls Starveling to the fabric-cutting and costume-fitting station.
+CLIP 166
+REFERENCE — FORCE FIRST MODEL. Singer: 22 ROBIN STARVELING. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+ROBIN STARVELING (he: SING): “Here, Peter Quince.”
+BACKGROUND: Starveling answers while gathering his measuring tape and setting the sewing spool beside his own dock.
+CLIP 167
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “Robin Starveling, you must play Thisbe’s mother. / Tom Snout, the tinker.”
+BACKGROUND: Quince gives Starveling the initial mother's costume module, then reaches toward Snout's metal-repair station.
+CLIP 168
+REFERENCE — FORCE FIRST MODEL. Singer: 20 TOM SNOUT. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+TOM SNOUT (he: SING): “Here, Peter Quince.”
+BACKGROUND: Snout answers beside his soldering tool and lifts the next unassigned role cartridge.
+CLIP 169
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “You, Pyramus’ father; / myself, Thisbe’s father; / Snug, the joiner, you, the lion’s part. / And, I hope here is a play fitted.”
+BACKGROUND: Quince distributes the two father modules and Snug's lion mechanism according to his exact first-rehearsal assignments.
+CLIP 170
+REFERENCE — FORCE FIRST MODEL. Singer: 21 SNUG. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+SNUG (he: SING): “Have you the lion’s part written? / Pray you, if it be, give it me, for I am slow of study.”
+BACKGROUND: Snug turns the unopened lion cartridge over slowly, looking for the written control sequence beside its empty voice fitting.
+================================================================
+BATCH 18 — ACT I CLIPS 171–180
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 171
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “You may do it extempore, for it is nothing but roaring.”
+BACKGROUND: Quince seats the simple roar-bellows unit inside the open lion jaw and shows its single operating lever.
+CLIP 172
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “Let me play the lion too. / I will roar that I will do any man’s heart good to hear me.”
