@@ -998,3 +998,122 @@ CLIP 172
 REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
 TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
 NICK BOTTOM (he: SING): “Let me play the lion too. / I will roar that I will do any man’s heart good to hear me.”
+BACKGROUND: Bottom reaches for that lever while still wearing his own lover's role cartridge, crowding both jobs onto his one station.
+CLIP 173
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “I will roar that I will make the Duke say ‘Let him roar again, let him roar again.’”
+BACKGROUND: He pumps the bellows again and again, proudly operating the lion apparatus long after its first successful test.
+CLIP 174
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “If you should do it too terribly, you would fright the Duchess and the ladies, that they would shriek;”
+BACKGROUND: Quince places the overactive lion head beside the miniature court seating plan, where its sudden jaw movement scatters the loose prop flowers.
+CLIP 175
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “and that were enough to hang us all.”
+BACKGROUND: He points from the excessive mechanism to the overhead service hooks supporting their unfinished theatre.
+CLIP 176
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM, 18 PETER QUINCE, 19 FRANCIS FLUTE, 20 TOM SNOUT, 21 SNUG, 22 ROBIN STARVELING together. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+MECHANICALS TOGETHER — NICK BOTTOM, PETER QUINCE, FRANCIS FLUTE, TOM SNOUT, SNUG, ROBIN STARVELING (they: SING): “That would hang us every mother’s son.”
+BACKGROUND: All six mechanicals sing the shared line together, looking up at their own suspended costume-and-tool harnesses.
+CLIP 177
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “I grant you, friends, if you should fright the ladies out of their wits, they would have no more discretion but to hang us.”
+BACKGROUND: Bottom steadies the swinging rehearsal support and brings the overworked lion control back toward its lower setting.
+CLIP 178
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “But I will aggravate my voice so, that I will roar you as gently as any sucking dove;”
+BACKGROUND: He carefully reduces the bellows stroke until the huge lion jaw produces only a tiny, delicate movement.
+CLIP 179
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “I will roar you an ’twere any nightingale.”
+BACKGROUND: He fits the small birdlike test reed to the same enormous lion mouth and admires its gentle operation.
+CLIP 180
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “You can play no part but Pyramus, for Pyramus is a sweet-faced man; / a proper man as one shall see in a summer’s day;”
+BACKGROUND: Quince removes the lion attachment from Bottom's reach and presents the polished lover's mask appropriate to Pyramus.
+================================================================
+BATCH 19 — ACT I CLIPS 181–190
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 181
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “a most lovely gentleman-like man. / Therefore you must needs play Pyramus.”
+BACKGROUND: He seats that mask's costume clip firmly on Bottom's existing role controller and returns the lion module to Snug.
+CLIP 182
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “Well, I will undertake it. / What beard were I best to play it in?”
+BACKGROUND: Bottom accepts Pyramus, then opens the maker's drawer of interchangeable theatrical beard attachments.
+CLIP 183
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “Why, what you will.”
+BACKGROUND: Quince leaves the drawer open and turns back to the crew's unfinished costumes.
+CLIP 184
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “I will discharge it in either your straw-colour beard, your orange-tawny beard, your purple-in-grain beard, or your French-crown-colour beard, your perfect yellow.”
+BACKGROUND: Bottom compares the differently colored beard modules against the same unchanged face, laying each detachable option along the bench.
+CLIP 185
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “Some of your French crowns have no hair at all, and then you will play bare-faced.”
+BACKGROUND: Quince lifts a bare crown attachment with no hair fittings at all and holds it beside Bottom's proposed beard collection.
+CLIP 186
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “But, masters, here are your parts, and I am to entreat you, request you, and desire you, to con them by tomorrow night;”
+BACKGROUND: He gives every worker the complete role ribbon and closes each assigned costume cartridge onto its proper controller.
+CLIP 187
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “and meet me in the palace wood, a mile without the town, by moonlight;”
+BACKGROUND: Quince joins the night-route map to the Duke's oak relay beacon beyond the town ring.
+CLIP 188
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 10 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “there will we rehearse, for if we meet in the city, we shall be dogg’d with company, and our devices known.”
+BACKGROUND: He closes the workshop's public projection screen over their unfinished scenery and routes the private rehearsal link toward the wood.
+CLIP 189
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “In the meantime I will draw a bill of properties, such as our play wants.”
+BACKGROUND: Quince draws the actual prop order on the copper-circuit scroll while the maker fits the theatre's final carry handles.
+CLIP 190
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “I pray you fail me not.”
+BACKGROUND: He tests every crew member's assigned contact against the same rehearsal departure signal.
+================================================================
+BATCH 20 — ACT I CLIPS 191–193
+Continue the established music and physical action. Every individual clip below carries its own selected-model references and timing instruction.
+================================================================
+CLIP 191
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 8 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “We will meet, and there we may rehearse most obscenely and courageously. / Take pains, be perfect; / adieu.”
+BACKGROUND: Bottom rallies the workers around the finished carry frame, checks its retaining clips with an exaggerated flourish, and lifts his end to depart.
+CLIP 192
+REFERENCE — FORCE FIRST MODEL. Singer: 18 PETER QUINCE. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+PETER QUINCE (he: SING): “At the Duke’s oak we meet.”
+BACKGROUND: Quince fixes their rendezvous token to the branched Duke's oak relay on the night-route map.
+CLIP 193
+REFERENCE — FORCE FIRST MODEL. Singer: 17 NICK BOTTOM. Open the actual JPEGs and use each visible character's own numbered block for face, hair, body, costume and equipment: https://drive.google.com/file/d/1ztxe_nt21aWQn33hdCHITup_PUibakyg/view?usp=drivesdk ; https://drive.google.com/file/d/1bkMqGeV3UiIL1jW2PEw0Zq4wjJzukpDB/view?usp=drivesdk. Only the named singer mouths this SING text; listeners react silently.
+TIMING: aim about 6 seconds for this part, then fit the complete SING text and scene at the established musical beat. Most renders should be about 8 seconds; 10 is a planning target. Allow 6–12 seconds, with 12 only when absolutely necessary. Preserve the words and singing pace; extend within that range or continue at the next musical phrase boundary rather than rush or trim.
+NICK BOTTOM (he: SING): “Enough. / Hold, or cut bow-strings.”
+BACKGROUND: Bottom locks the tensioned crystal sail-cords into their cleats, and all six mechanicals carry their rehearsal equipment toward the wood.
+STAGE — SHAKESPEARE: [Exeunt.]
+END OF COMPLETE ACT I
+SOURCE
+William Shakespeare, A Midsummer Night’s Dream, Project Gutenberg #1514: https://www.gutenberg.org/ebooks/1514
+Plain-text edition: https://www.gutenberg.org/cache/epub/1514/pg1514.txt
