@@ -1,3 +1,5 @@
+> **SUPERSEDED AS CURRENT READ/RECONCILE ORDER — 29 NOVEMBER 2026:** This is the earlier 26 November “Posted to shared GitHub reference” version. For current instructions, use the [more recently updated hyphenated handoff](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/RECENT_CHAT_QC_AND_CROSS-AGENT_HANDOFF_2026-11-26.md) and the [Project Compass](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/PROJECT_COMPASS_AND_BUILD_PLAN_2026-11-26.md). The later owner correction is explicit: **SPAWER is a transcription error only and must not be used; SPAWNER is the intended spelling.** This notice preserves the dated content below for provenance; do not use its earlier “unapproved/unverified wordplay” wording as current.
+
 # RECENT CHAT QC & CROSS-AGENT HANDOFF
 **Owner-directed handoff:** 26 November 2026  
 **Status:** Posted to shared GitHub reference. Recipient read/acceptance is NOT yet verified. This is a read/reconcile order, not a general canon expansion or implementation GO.
