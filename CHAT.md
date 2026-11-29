@@ -15,6 +15,8 @@ Required order of work:
 
 **Critical distinction:** Recording something is not the same as maintaining knowledge of it. A durable record must be retrievable and brought back into subsequent work when relevant.
 
+> **PUBLIC-REPO PRIVACY NOTE — 29 NOVEMBER 2026:** The current Godot handoff and public asset manifest intentionally withhold private archive names, file IDs, checksums and Drive URLs. Older dated entries later in this CHAT file still contain historical private-source links and archive identifiers; they are legacy provenance, not active access pointers. Do not reuse or repost them. Gemini / CO is the sole Drive steward under the current order. A full redaction of older CHAT entries and public issue comments has **not** been performed in this review and remains a separate cleanup decision.
+
 **Role boundary:** Google Drive and Google-native source library are Gemini/CO's responsibility. ChatGPT/XO is responsible for GitHub Wiki/shared reference stewardship. Do not create or edit Google files, catalogs or folders from the ChatGPT lane. Give Gemini a specific, source-linked handoff when Google work is required. A GitHub handoff is not proof that Gemini read or accepted it.
 
 This correction governs ChatGPT's working behavior. It does not rewrite project lore, promote a proposal to canon, authorize changes to protected files, or authorize implementation.
