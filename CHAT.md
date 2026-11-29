@@ -19,6 +19,9 @@ Required order of work:
 
 This correction governs ChatGPT's working behavior. It does not rewrite project lore, promote a proposal to canon, authorize changes to protected files, or authorize implementation.
 
+**29 NOVEMBER 2026 — CURRENT SOURCE-ROUTING CORRECTION:** The `brainstorm/` directory is absent from the current `chat.work.open.ai` main tree. Its last readable snapshot is the read-only historical commit [b96e19c](https://github.com/IsekaiSensei/chat.work.open.ai/tree/b96e19c69d4defb7dc99276e33392cf4ee6a9c62/brainstorm). The older “READ AND EDIT” instruction below is superseded: do not append to or recreate that deleted path. Use the current project index and its focused records instead: [Project Compass](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/PROJECT_COMPASS_AND_BUILD_PLAN_2026-11-26.md), [Scrolls / Art Direction](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md), [Game Task Register](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md), and [current Godot handoff](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/game/GODOT_CURRENT_BUILD_HANDOFF.md).
+
+
 ---
 
 ## Meta document format and access
@@ -295,3 +298,13 @@ This window made no meshes, scenes, or shaders. The include decision is filed fo
 - **Tests HERE:** GitHub source-text checks verified config, scene/script references and presence of existing graphics, Foundry, WorldSeed 1.0 and inventory scripts. **NOT TESTED HERE:** Godot parser/editor/launch, gameplay, imports, FPS, save/load/reset, ZIP CRC/SHA. **Bugs fixed HERE:** NONE; prior mixed indentation/parse reports still require Godot 4.7 check. No GDScript, `.tscn`, shader, texture, GLB, ZIP or game file authored or replaced by this window.
 
 **NEXT to Godot ChatGPT / Grok:** Keep one current game and one shared [brainstorm](brainstorm/GERTECH_SHARED_BRAINSTORM_2026-11-10.md). Run real engine tests against latest code; consider an isolated quality-switch-controlled *visual-only* crystal-canister/lattice-bend preview based on approved shapes; do not change receipts, module schema, Tetris controls, art identities, or film instructions without separate owner authorization. Coordination: [issue #12](https://github.com/IsekaiSensei/chat.work.open.ai/issues/12). GitHub post does not establish another agent has read or accepted it.
+
+## 2026-11-29 — Phone-derived flying robot / material plausibility reference
+
+The owner clarified that the supplied crystal-winged android image is what the iPhone becomes: **a little flying robot**. The phone becomes the robot; do not attach a phone to an android or add a smartphone slab to its torso. Preserve the supplied image. A generated phone-torso reinterpretation from this conversation is rejected and is not an approved visual source.
+
+Owner-specified technology anchors are **superconductors and flexible glass**. Their exact functions, flight mechanism, power source, cooling method, dimensions, and transformation sequence remain open. The new reference and concise real-science boundaries are filed in [GERTECH Scrolls / Art Direction §8](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md). Real ultra-thin bendable glass has controlled bend limits; superconductors require cooling and are not a power source or lift mechanism by themselves; small ion-wind robots have demonstrated controlled flight but still face onboard-power limits. See the linked technical references in §8.
+
+**Keep distinct:** the historical winged android in the old shared brainstorm originated as a Dyson-swarm maintenance design with a multifunctional wing assembly. Whether that is the same design as the phone-derived robot is unresolved. The old brainstorm is now historical/read-only; do not merge the concepts or recreate the deleted active brainstorm path.
+
+**No Godot code, scene, shader, 3D asset, or original image was changed.** No Godot runtime test was performed.
