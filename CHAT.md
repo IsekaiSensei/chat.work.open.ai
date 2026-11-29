@@ -308,3 +308,5 @@ Owner-specified technology anchors are **superconductors and flexible glass**. T
 **Keep distinct:** the historical winged android in the old shared brainstorm originated as a Dyson-swarm maintenance design with a multifunctional wing assembly. Whether that is the same design as the phone-derived robot is unresolved. The old brainstorm is now historical/read-only; do not merge the concepts or recreate the deleted active brainstorm path.
 
 **No Godot code, scene, shader, 3D asset, or original image was changed.** No Godot runtime test was performed.
+
+**Additional source QC — TPU reference:** The University of Tokyo leg's printed TPU lattice is compliant, but does not actively contract on its own. Motors pull wires through Bowden cables; the life-size stepping demonstration used external suspension and did not establish independent walking. Use it as a compliant-geometry reference, not self-powered muscle. Primary paper: https://doi.org/10.1002/aisy.70537 .
