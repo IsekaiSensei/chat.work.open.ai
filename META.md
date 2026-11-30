@@ -18,3 +18,12 @@ For other performances, follow the act’s own script and sound assignment in th
 For any visual or storyboard work involving orbital transport, pocket connections, lattice construction or GERTECH Scrolls, read the [Cross-Agent World Layer Alignment Order](WORLD_LAYER_ALIGNMENT_ORDER_2026-11-26.md) and its canonical linked pages. Orbital trajectories and Gate/pocket connections are different systems. Near-Dyson/manifold material is **DESIGN ONLY**. Scrolls are JPEG visual reference sheets, not LoRAs. Use renderer-compatible geometry language when needed without changing the design vocabulary.
 
 **No render or rerender GO is included here.** Do not change active film routing, scripts, character identity, likeness, shots, timing or production queues based on this notice.
+
+
+## UNRESOLVED ROUTING IDENTITIES — QC GUARD (30 NOVEMBER 2026)
+
+The current records do not establish a mapping between:
+- **The Director's Double** (working title in historical Issue #7) and **The Copy Episode** (current screenplay pointer above).
+- The **228-clip batch** protected in Issue #7, the **DARPA D001–D010** batch, and the **R001–R498** ten-second sequence.
+
+Keep these titles and batch identifiers separate. Do not rename, merge, reassign, rerender, or infer that one sequence is a continuation or replacement of another without the Captain's explicit clarification. D001–D010 remains owner-reported complete/filed; individual final MP4 receipts have not been independently checked here. D011 is not confirmed complete. The no-render/no-rerender hold remains in force.
