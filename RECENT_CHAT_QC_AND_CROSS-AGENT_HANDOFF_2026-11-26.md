@@ -93,3 +93,17 @@ No image files were moved, uploaded, replaced or deleted by this text-only redac
 At the time it was written, this 26 November order proposed one additive Google-native QC/recovery document and necessary updates to the existing catalog. Those Drive creation/edit actions are now **PAUSED** by the 29 November preservation order. Do not execute them until the Captain explicitly resumes them. The current order does **not** authorize moves, deletion, renaming, folder restructuring, permission changes, or changes to the existing World Bible, ORDERS, META Router or protected instructions.
 
 ChatGPT did not open or edit Google Drive in this pass. The inaccessible share contents remain blocked. No code, game mechanics, art, film assets or canon are changed by this handoff.
+
+---
+
+## LIVE GOOGLE-NATIVE SOURCE ANCHORS — 30 NOVEMBER 2026
+
+These are additive cross-links to the current Google-native source documents. They point to the live Drive anchors and do not copy their contents into GitHub or create a replacement hub.
+
+- [WORLD BIBLE — GERTECH (live 8-tab document)](https://docs.google.com/document/d/1wiIjBtDvhunHwL7XHHaK-IFejjtd4SeIq-0z6vG7ofE/edit?usp=drivesdk&ouid=110848577811770300644)
+- [ORDERS — CURRENT](https://docs.google.com/document/d/1qHzHhlbDweQQrqcOT8rxuurhSO9SpKmRWs4iqY-CWzc/edit?usp=drivesdk&ouid=110848577811770300644)
+- [Controlled Production Glossary](https://docs.google.com/document/d/17_ZTRj0XPgmXc0cl85F9IMNoKXYsXO4vXFm3Pc7oL84/edit?usp=drivesdk&ouid=110848577811770300644)
+- [System Repair Log — 2026-11-29](https://docs.google.com/document/d/1RLirTdDErTp8CZOnVhNbN_dFYQoXUE0qnMePen_PUpk/edit?usp=drivesdk&ouid=110848577811770300644)
+- [Master BOM Workbook — 2026-11-03 / Aug 29 base](https://docs.google.com/spreadsheets/d/1v-DFTT4J4PU5FWEonBSUma6kD5JvM9Zi/edit)
+
+**Link-only update:** preserve the existing handoff, roles, agent framework, and shared-workspace language. Do not duplicate Drive content, create a new hub, or change Drive files.
