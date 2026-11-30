@@ -259,7 +259,7 @@ The twins' future cosmic role is a **Gemini Orbital Space Data Center satellite 
 
 ### Owner-supplied canon references
 
-- [CANON — Giggle and Googles](https://docs.google.com/document/d/1ZT-Unic8b05aRlJTOzDsU0UacOOGcUeKcaReNkiuPsQ/edit?usp=drivesdk&ouid=110848577811770300644)
+- [CANON — Giggle and Googles](https://docs.google.com/document/d/1ZT-Unic8b05aRlJTOzDsU0UacOOGcUeKcaReNkiuPsQ/edit)
 - [Giggle and Googles canon visual dossier (PNG)](https://drive.google.com/file/d/1RLcspQPIEijl5Kk9Vg07L9k78-5cwy1p/view)
 
 These links are source pointers supplied with the 30 November execution order. Their contents have not been independently reopened in this GitHub editing session.
