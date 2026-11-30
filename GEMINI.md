@@ -154,8 +154,8 @@ If access is missing, name the precise file or action and keep unrelated work mo
 ## 9. Bridge links — working map
 
 ### Command and agent references
-- [Repository front door](README.md)
-- [Current operating orders](ORDERS.md)
+- [Shared TO WORLD repository front door](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md)
+- [Current Drive preservation order](CO_DRIVE_EXPORT_AND_PRE-WIPE_HANDOFF_2026-11-29.md)
 - [ChatGPT / XO](CHAT.md)
 - [Grok](GROK.md)
 - [Work](WORK.md)
