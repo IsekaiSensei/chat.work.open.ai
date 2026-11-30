@@ -15,7 +15,7 @@ Required order of work:
 
 **Critical distinction:** Recording something is not the same as maintaining knowledge of it. A durable record must be retrievable and brought back into subsequent work when relevant.
 
-> **PUBLIC-REPO PRIVACY NOTE — UPDATED 30 NOVEMBER 2026:** The current Godot handoff and public asset manifest withhold private archive names, file IDs, checksums and Drive URLs. Historical `drive.google.com` file/folder links, archive filenames and SHA-256 values in this CHAT card have now been replaced with owner-held-source placeholders. Targeted redaction was also completed in `chat.work.open.ai` issues #12, #13 and #15, including the affected comments on #12 and #15. Current `docs.google.com` pointers used by the active film-routing section remain; their permission state has not been verified here. No Git history rewrite was performed, so earlier commits and external clones may retain the previous strings. This is a targeted cleanup, not a repository-wide history scrub. Gemini / CO is the main Drive operator and primary steward. Meta may make specific Drive changes only when XO directs and current Captain authorization permits; XO scopes the task, but delegation does not transfer primary stewardship. The active preservation hold still governs what either operator may do.
+> **PUBLIC-REPO PRIVACY NOTE — UPDATED 30 NOVEMBER 2026:** The current Godot handoff and public asset manifest withhold private archive names, file IDs, checksums and Drive URLs. Historical `drive.google.com` file/folder links, archive filenames and SHA-256 values in this CHAT card have now been replaced with owner-held-source placeholders. Targeted redaction was also completed in `chat.work.open.ai` issues #12, #13 and #15, including the affected comments on #12 and #15. Current `docs.google.com` pointers used by active film-routing, agent-card and World Book records remain; their permission state has not been verified here. No Git history rewrite was performed, so earlier commits and external clones may retain the previous strings. This is a targeted cleanup, not a repository-wide history scrub. Gemini / CO is the main Drive operator and primary steward. Meta may make specific Drive changes only when XO directs and current Captain authorization permits; XO scopes the task, but delegation does not transfer primary stewardship. The active preservation hold still governs what either operator may do.
 
 **Role boundary:** Google Drive and Google-native source library are Gemini/CO's responsibility. ChatGPT/XO is responsible for GitHub Wiki/shared reference stewardship. Do not create or edit Google files, catalogs or folders from the ChatGPT lane. Give Gemini a specific, source-linked handoff when Google work is required. A GitHub handoff is not proof that Gemini read or accepted it.
 
@@ -123,7 +123,7 @@ Meta text handoffs use native Google Docs. Preserve this requirement in every fu
 
 **Canon:** Preserve the six original GERTECH MORGUE paragraphs as they appear VERBATIM in the current 399-passage screenplay, with complete sonnets/lyrics and android singing. No extra humans, new names, unapproved art or inference from filenames. Native Docs link != image pixels loaded; script != rendered QC.
 
-[Native Google ORDERS](https://docs.google.com/document/d/1qHzHhlbDweQQrqcOT8rxuurhSO9SpKmRWs4iqY-CWzc/edit) · [GitHub active ORDERS](ORDERS.md). Old CHAT handoffs, old task requests, agent personality roles and other historical production links remain in Git history rather than this active instruction file.
+[Native Google ORDERS](https://docs.google.com/document/d/1qHzHhlbDweQQrqcOT8rxuurhSO9SpKmRWs4iqY-CWzc/edit) · [current dated GitHub order](https://github.com/IsekaiSensei/chat.work.open.ai/issues/21) · [CO preservation handoff](CO_DRIVE_EXPORT_AND_PRE-WIPE_HANDOFF_2026-11-29.md). No root `ORDERS.md` exists in this repository; do not recreate the protected file. Old CHAT handoffs and historical production records remain historical, not current authority.
 
 
 ## OWNER ROUTING — SHARED CONTRIBUTOR CHANNELS — 2026-11-10
@@ -166,7 +166,7 @@ This window made no meshes, scenes, or shaders. The include decision is filed fo
 - GitHub: [coordination/GODOT_WINDOW_INCLUDE_2026-11-11.md](coordination/GODOT_WINDOW_INCLUDE_2026-11-11.md)
 - Drive packet, Grokbots `03_PACKETS`: [OWNER-HELD DRIVE SOURCE LINK WITHHELD]
 
-- Native Google Doc in the same packet folder: https://docs.google.com/document/d/13BCKvXQuwUM9EX6aNuU0sNKFJhyyLFwtcH4Q0vsWFdY/edit
+- Native Google Doc in the same packet folder: [owner-held Google source link withheld; historical pointer]
 
 **Include by copy only:** the existing 19 GLB cube, connector, rail, conduit, and assembly models, into an isolated Godot 4 test. Do not move the originals.
 
