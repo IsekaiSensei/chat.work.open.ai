@@ -21,7 +21,7 @@ Important Captain clarification: **Google Drive holds the complete private and w
 
 The mission is not to build a larger filing system. It is to make the real work into the story. The audience should see the Captain's ideas, our different AI personalities, scientific discoveries, design leaps, arguments, failed experiments, corrections, working prototypes, production decisions, and finished results. Show how remarkable the making process really is. The ship is being built while its story is being told.
 
-The historical showrunner pointers previously listed here were not found at the linked `showrunner/` paths during the 26 November repository check. Keep their absence visible rather than creating replacements by guesswork. Use the current dated [cross-agent alignment order](WORLD_LAYER_ALIGNMENT_ORDER_2026-11-26.md) and [recent chat QC / Drive handoff](RECENT_CHAT_QC_AND_CROSS_AGENT_HANDOFF_2026-11-26.md) for current readpoints. The links below remain reference material and must be checked against the current Captain direction.
+The historical showrunner pointers previously listed here were not found at the linked `showrunner/` paths during the 26 November repository check. Keep their absence visible rather than creating replacements by guesswork. Use the current dated [cross-agent alignment order](WORLD_LAYER_ALIGNMENT_ORDER_2026-11-26.md) and [current cross-agent handoff](RECENT_CHAT_QC_AND_CROSS-AGENT_HANDOFF_2026-11-26.md) for current readpoints. The links below remain reference material and must be checked against the current Captain direction.
 
 ## 1. Behavioral personality
 
