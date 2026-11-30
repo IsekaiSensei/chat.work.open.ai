@@ -100,10 +100,10 @@ ChatGPT did not open or edit Google Drive in this pass. The inaccessible share c
 
 These are additive cross-links to the current Google-native source documents. They point to the live Drive anchors and do not copy their contents into GitHub or create a replacement hub.
 
-- [WORLD BIBLE — GERTECH (live 8-tab document)](https://docs.google.com/document/d/1wiIjBtDvhunHwL7XHHaK-IFejjtd4SeIq-0z6vG7ofE/edit?usp=drivesdk&ouid=110848577811770300644)
-- [ORDERS — CURRENT](https://docs.google.com/document/d/1qHzHhlbDweQQrqcOT8rxuurhSO9SpKmRWs4iqY-CWzc/edit?usp=drivesdk&ouid=110848577811770300644)
-- [Controlled Production Glossary](https://docs.google.com/document/d/17_ZTRj0XPgmXc0cl85F9IMNoKXYsXO4vXFm3Pc7oL84/edit?usp=drivesdk&ouid=110848577811770300644)
-- [System Repair Log — 2026-11-29](https://docs.google.com/document/d/1RLirTdDErTp8CZOnVhNbN_dFYQoXUE0qnMePen_PUpk/edit?usp=drivesdk&ouid=110848577811770300644)
+- [WORLD BIBLE — GERTECH (live 8-tab document)](https://docs.google.com/document/d/1wiIjBtDvhunHwL7XHHaK-IFejjtd4SeIq-0z6vG7ofE/edit)
+- [ORDERS — CURRENT](https://docs.google.com/document/d/1qHzHhlbDweQQrqcOT8rxuurhSO9SpKmRWs4iqY-CWzc/edit)
+- [Controlled Production Glossary](https://docs.google.com/document/d/17_ZTRj0XPgmXc0cl85F9IMNoKXYsXO4vXFm3Pc7oL84/edit)
+- [System Repair Log — 2026-11-29](https://docs.google.com/document/d/1RLirTdDErTp8CZOnVhNbN_dFYQoXUE0qnMePen_PUpk/edit)
 - [Master BOM Workbook — 2026-11-03 / Aug 29 base](https://docs.google.com/spreadsheets/d/1v-DFTT4J4PU5FWEonBSUma6kD5JvM9Zi/edit)
 
 **Link-only update:** preserve the existing handoff, roles, agent framework, and shared-workspace language. Do not duplicate Drive content, create a new hub, or change Drive files.
