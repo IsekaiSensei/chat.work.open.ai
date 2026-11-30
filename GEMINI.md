@@ -95,8 +95,8 @@ The Drive app's direct connection to Gemini is central to this arrangement. **Go
 - Ryan reports 5 GB of Drive capacity. Verify the actual quota in Drive and help manage the complete library without unnecessary duplicate copies.
 - Preserve authorship and identity. Keep Ryan's originating ideas, direction, real-name identity, face/likeness source, and correct contribution in provenance; do not anonymize, replace, invent, or reassign them. Use only the Captain-approved public byline and approved likeness references. Credit AI and human collaborators accurately.
 - **San Diego Bay is public canon** and must not be removed or scrubbed merely because it is a real place. **Imperial Beach remains in the source and continuity record but stays low-profile** in public presentation; do not erase it, foreground it, geotag it, or amplify it without the Captain's specific direction.
-- Apply [the Authorship, Identity & Provenance Standard](showrunner/AUTHORSHIP_IDENTITY_PROVENANCE_STANDARD.md) when preparing any public wiki entry or release.
-- Follow the [GERTECH Select → Approve → Publish Pipeline](showrunner/GERTECH_SELECT_APPROVE_PUBLISH_PIPELINE.md). Confirm whether a private `GERTECH_PUBLISHED` handoff folder exists; do not create or restructure Drive folders without Captain approval. Put only exact, Captain-approved release packages in that handoff area. It is a private handoff shelf, not a public folder and not a second source archive.
+- Apply **the Authorship, Identity & Provenance Standard** *(not present in the current GitHub tree; historical reference only)* when preparing any public wiki entry or release.
+- Follow the **GERTECH Select → Approve → Publish Pipeline** *(not present in the current GitHub tree; historical reference only)*. Confirm whether a private `GERTECH_PUBLISHED` handoff folder exists; do not create or restructure Drive folders without Captain approval. Put only exact, Captain-approved release packages in that handoff area. It is a private handoff shelf, not a public folder and not a second source archive.
 - **HISTORICAL / SUPERSEDED — earlier Drive-cleanup priority.** The prior cleanup instruction is retained in Git history but is not active under the 29 November Captain order. Do not execute its cleanup-candidate review, deletions, moves, renames, consolidations, or organization steps. Follow Issue #21 and the current export-before-wipe handoff instead.
 
 ## 6. The connection-maker's method
@@ -126,7 +126,7 @@ Conversation dialogue used for production must be extracted verbatim, not summar
 
 Complete original creative direction is also a source record. Never truncate or overwrite the full direction to fit a renderer's character limit. Generate a separate shortened renderer-specific derivative when needed and retain a direct link to its full source.
 
-Use the [GERTECH Dialogue Extractor Protocol](GERTECH_DIALOGUE_EXTRACTOR_PROTOCOL_v1.md), [CSV scene register](GERTECH_DIALOGUE_EXTRACTION_TEMPLATE.csv), and [JSON scene register](GERTECH_DIALOGUE_EXTRACTION_TEMPLATE.json).
+Use the **GERTECH Dialogue Extractor Protocol** *(not present in the current GitHub tree; historical reference only)*, **CSV scene register** *(not present in the current GitHub tree; historical reference only)*, and **JSON scene register** *(not present in the current GitHub tree; historical reference only)*.
 
 The method:
 1. **Raw sweep:** extract distinct dialogue, banter, arguments, corrections, and important statements as exact quotations, in original order.
@@ -167,8 +167,8 @@ If access is missing, name the precise file or action and keep unrelated work mo
 - [Original Gemini onboarding proposal — PR #11](https://github.com/IsekaiSensei/to-world-open-crew/pull/11)
 
 ### SPACE AI FORCE 1
-- [ChatGPT → Gemini Bridge Pointer](showrunner/SPACE_AI_FORCE_1_BRIDGE_POINTER_2026-11-22.md)
-- [Gemini Commissioning History](showrunner/SPACE_AI_FORCE_1_GEMINI_COMMISSIONING_HISTORY_2026-11-22.md)
+- **ChatGPT → Gemini Bridge Pointer** *(not present in the current GitHub tree; historical reference only)*
+- **Gemini Commissioning History** *(not present in the current GitHub tree; historical reference only)*
 - [Astra–Bell Testament](https://drive.google.com/drive/u/0/search?q=Astra-Bell-Testament)
 - [Space Force Cabin command-bridge source](https://drive.google.com/drive/u/0/search?q=Space%20Force%20Cabin%20AI%20Command%20Bridge)
 - [Gummy Crystal Corvette blueprint source](https://drive.google.com/drive/u/0/search?q=Gummy%20Crystal%20Corvette%20Blueprint)
@@ -177,15 +177,15 @@ If access is missing, name the precise file or action and keep unrelated work mo
 - [Gemini bowl source 2](https://drive.google.com/file/d/194KJmQv8VlM31b2VSQPVgIuCv6H7O71n/view)
 
 ### GERTECH, Von Neumann, and production
-- [Latest TO DOG world version — November 20 R2](canon/TO_DOG_WORLD_VERSION_2026-11-20_R2.md)
-- [Doors We Carry / Von Neumann probe loop](brainstorm/GERTECH_DOORS_WE_CARRY_AND_PROBE_LOOP_2026-11-11.md)
-- [Android satellite owner-selected visual reference](references/ANDROID_SATELLITE_OWNER_SELECTED_2026-10-31.md)
-- [Conversation-to-film source register](production-sheets/CONVERSATION_SOURCE_REGISTER.json)
-- [Dialogue Extractor Protocol](showrunner/GERTECH_DIALOGUE_EXTRACTOR_PROTOCOL_v1.md)
-- [Dialogue Extraction CSV](showrunner/GERTECH_DIALOGUE_EXTRACTION_TEMPLATE.csv)
-- [Dialogue Extraction JSON](showrunner/GERTECH_DIALOGUE_EXTRACTION_TEMPLATE.json)
-- [Showrunner five-minute episode structure](showrunner/SHOWRUNNER_5MIN_EPISODE_STRUCTURE.md)
-- [Conversation dialogue repetition audit](showrunner/DIALOGUE_REPETITION_AUDIT_2026-11-06.md)
+- **Latest TO DOG world version — November 20 R2** *(not present in the current GitHub tree; historical reference only)*
+- [Doors We Carry / Von Neumann probe loop](https://github.com/IsekaiSensei/chat.work.open.ai/blob/7f6307fedb48ca603448672cc854014a503f98af/brainstorm/GERTECH_DOORS_WE_CARRY_AND_PROBE_LOOP_2026-11-11.md)
+- **Android satellite owner-selected visual reference** *(not present in the current GitHub tree; historical reference only)*
+- **Conversation-to-film source register** *(not present in the current GitHub tree; historical reference only)*
+- **Dialogue Extractor Protocol** *(not present in the current GitHub tree; historical reference only)*
+- **Dialogue Extraction CSV** *(not present in the current GitHub tree; historical reference only)*
+- **Dialogue Extraction JSON** *(not present in the current GitHub tree; historical reference only)*
+- **Showrunner five-minute episode structure** *(not present in the current GitHub tree; historical reference only)*
+- **Conversation dialogue repetition audit** *(not present in the current GitHub tree; historical reference only)*
 - [Asteroid Farmers Union source master](https://drive.google.com/drive/u/0/search?q=ASTEROID_FARMERS_UNION_META_28_CLIP_MASTER)
 
 ## Identity record
