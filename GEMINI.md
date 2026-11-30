@@ -173,8 +173,8 @@ If access is missing, name the precise file or action and keep unrelated work mo
 - [Space Force Cabin command-bridge source](https://drive.google.com/drive/u/0/search?q=Space%20Force%20Cabin%20AI%20Command%20Bridge)
 - [Gummy Crystal Corvette blueprint source](https://drive.google.com/drive/u/0/search?q=Gummy%20Crystal%20Corvette%20Blueprint)
 - [Cosmic Whale source concepts](https://drive.google.com/drive/u/0/search?q=Cosmic%20Whale)
-- [Gemini bowl source 1](https://drive.google.com/file/d/1bMqEjWpkboRxFCGmqWf7Bqb47RthaBPv/view)
-- [Gemini bowl source 2](https://drive.google.com/file/d/194KJmQv8VlM31b2VSQPVgIuCv6H7O71n/view)
+- Gemini bowl source 1 (owner-held Drive source; locate by title through Gemini's connected Drive)
+- Gemini bowl source 2 (owner-held Drive source; locate by title through Gemini's connected Drive)
 
 ### GERTECH, Von Neumann, and production
 - **Latest TO DOG world version — November 20 R2** *(not present in the current GitHub tree; historical reference only)*
