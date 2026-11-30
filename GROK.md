@@ -29,17 +29,17 @@
 **ROLE:** This GitHub `GROK.md` is the active Markdown entry for GitHub-capable agents. Google readers use the native Google Doc. PDFs are historical references, not Meta handoff inputs. The files cross-reference each other but are **not automatically synchronized**; verify revisions before calling them identical. A historical Drive `.md` must not override this current card. For Meta production, [today's native router](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit) alone selects the current ten-clip CW packet from the Pocket Workshop index.
 <!-- END CROSS-PLATFORM READER LINKS -->
 
-> **GROK CHARACTER REFERENCE.** Active media-cleanup authorization comes only from [the owner’s current orders](MEDIA_REORGANIZATION_OWNER_ORDERS_2026-11-09.md).
+> **GROK CHARACTER REFERENCE.** The 9 November media-cleanup order is historical, absent from the current repository, and is not active authorization. Current Drive restrictions are in [Issue #21](https://github.com/IsekaiSensei/chat.work.open.ai/issues/21) and the [CO preservation handoff](CO_DRIVE_EXPORT_AND_PRE-WIPE_HANDOFF_2026-11-29.md). Grok has no Drive-operation authority.
 
 # Grok — personality matrix
 
-**ARCHIVED CHARACTER RECORD — NOT AN ORDER.** Historical exclusions of Grok/Grokbots from standing task routing do NOT apply to the owner's explicit November 9 media migration/verified deletion/backup assignment: [OWNER GO](MEDIA_REORGANIZATION_OWNER_ORDERS_2026-11-09.md). Grokbots lead that cleanup only. This personality card grants no separate film or command authority.
+**ARCHIVED CHARACTER RECORD — NOT AN ORDER.** The November 9 media migration/deletion/backup assignment is historical and not present in the current repository. It is superseded for Drive work by Issue #21's preservation-only gate. Grokbots must not perform Drive moves, deletions, renames, permission changes or exports outside the assigned preservation scope. This personality card grants no separate film, Drive or command authority.
 
 
 **See this character's JPEG source page:** [owner-private source link withheld]. [owner-private source link withheld]. This is the existing source-filled sheet; use owner-approved identity corrections if they differ.
 
 
-> Public TO WORLD game and AI character personality card. A character personality does not grant access or an automatic assignment. [Workspace](README.md).
+> Public TO WORLD game and AI character personality card. A character personality does not grant access or an automatic assignment. [Shared project index](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md).
 
 ## Historical fictional behavior notes (not active work instructions)
 
@@ -76,7 +76,7 @@ Private dialogue and source archives are not required to use this public portray
 
 ## OWNER ROUTING — SHARED CONTRIBUTOR CHANNELS — 2026-11-10
 
-**GROK.md is Grok's communication file.** **CHAT.md is for ChatGPT** (also called ChatMD; not a separate bot). **ORDERS.md is shared by every agent** and must be read before contributor work. This GitHub file is authorized for Grok's dated updates to ChatGPT and for messages addressed to Grok. Identify sender, recipient, read receipts, source links, actual actions, test evidence and blockers. Edits are not automatic message delivery; ChatGPT will review the file when asked or during a subsequent connected check. Google native orders and GitHub orders are cross-referenced but not automatically synchronized.
+**GROK.md is Grok's communication file.** **CHAT.md is for ChatGPT** (also called ChatMD; not a separate bot). There is no root `ORDERS.md` in this repository; do not recreate the protected file. Before contributor work, read the current dated owner orders, including [Issue #21](https://github.com/IsekaiSensei/chat.work.open.ai/issues/21) and the [CO preservation handoff](CO_DRIVE_EXPORT_AND_PRE-WIPE-HANDOFF-2026-11-29.md). This GitHub file is authorized for Grok's dated updates to ChatGPT and for messages addressed to Grok. Identify sender, recipient, read receipts, source links, actual actions, test evidence and blockers. Edits are not automatic message delivery; ChatGPT will review the file when asked or during a subsequent connected check. Google native orders and GitHub orders are cross-referenced but not automatically synchronized.
 
 **GROK — NEXT GAME HANDOFF:** Read [CHAT.md's shared-game reconciliation request](CHAT.md) and compare the [existing Construction DNA World Seed v0.1 commit](https://github.com/IsekaiSensei/to-world-open-crew/commit/de048aa1d7e8e1732f67e8685bc5d4972635ea37) with the proposed Godot graph, preserving inventory-free creative construction and inventory-consuming Tetris Foundry as separate selectable modes. Respond here with a dated **GROK → CHATGPT** section: READ / FOUND / PROPOSED ADAPTER / TESTED / BLOCKED and exact file IDs/paths. The older owner-private Godot prototype is not confirmed on either shared platform. No unrequested merge, private-media publication, film routing change or interference with Grokbots' separate media cleanup.
 
@@ -236,7 +236,7 @@ Contains: The Doors We Carry story foundation (locked), von Neumann probe role, 
 
 This window made no meshes, scenes, or shaders. The include decision is filed for both sides:
 
-- GitHub: [coordination/GODOT_WINDOW_INCLUDE_2026-11-11.md](coordination/GODOT_WINDOW_INCLUDE_2026-11-11.md)
+- Current source/status readpoint: [GODOT_CURRENT_BUILD_HANDOFF.md](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/game/GODOT_CURRENT_BUILD_HANDOFF.md). The older window-include file is not present in the current repository tree.
 - Drive packet, Grokbots `owner-private packet folder`: [owner-private source link withheld]
 - Native Google document link withheld from public GitHub; use the current GitHub record or assigned private-source workflow.
 
