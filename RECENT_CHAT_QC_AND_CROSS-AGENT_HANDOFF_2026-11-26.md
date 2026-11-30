@@ -5,8 +5,9 @@
 ## Command and storage boundary
 
 - **Ryan — Captain:** final authority over canon, direction, priorities, approvals and release.
-- **Gemini — CO:** sole Google Drive / Google-native source-library steward. Gemini inspects and updates Drive and the existing media master catalog within the Captain's permissions.
-- **ChatGPT — XO:** GitHub Wiki / shared reference stewardship, cross-source review, GitHub operations, continuity and handoff coordination. ChatGPT does not operate Google Drive or create parallel Google source files.
+- **Gemini — CO:** main Google Drive operator and primary steward of the Google-native source library.
+- **Meta:** delegated operator; may make specific Drive changes only when XO directs and the Captain's current authorization permits. XO scopes the task; delegation does not transfer primary stewardship from Gemini.
+- **ChatGPT — XO:** GitHub Wiki / shared reference stewardship, cross-source review, GitHub operations, continuity and handoff coordination. ChatGPT does not itself operate Google Drive or create parallel Google source files.
 - **Other agents:** preserve individual identities and contributions. Read and report within assigned specialist scope.
 
 **Google is Gemini's workspace. GitHub Wiki is ChatGPT's stewardship lane and the shared crew reference.** Drive and GitHub are not mirrors. Do not upload private Drive content or original artwork to public GitHub. Gemini writes to Drive; ChatGPT writes to GitHub. A GitHub handoff is not proof Gemini read or accepted it.
@@ -33,6 +34,8 @@ The earlier QC report that could not see this section was a stale/incomplete vie
 
 Both are source-recovery / cross-reference documents, not new canon, implementation claims or substitutes for original images / World Bible. They keep four experiential lenses distinct from four governance layers. Owner clarification: SPAWER is a transcription error only and must not be used; SPAWNER is the intended spelling. Spawn Point = place of manifestations. No Microbo specification is invented.
 
+**HISTORICAL / PAUSED BY THE 29 NOVEMBER PRESERVATION ORDER:** This 26 November handoff remains a source record, not current Drive execution authority. The Google Drive creation and catalog-edit steps below are paused. While the current hold is active, Gemini's permitted scope is inventory, read-only inspection, preservation export and download verification. No new Google docs, catalog edits, moves, renames, deduplication, permission changes, cleanup or deletion. Meta may act only when XO directs and the Captain's current authorization permits; the present hold does not authorize those changes.
+
 ## C. Gemini / Google Drive order
 
 Gemini is directed to use its actual connected Google Drive and Google-native tools.
@@ -43,43 +46,19 @@ Gemini is directed to use its actual connected Google Drive and Google-native to
    `TO_WORLD_QC_2026-11-26 — Quantum Table, Mesh, Armature Castle, Tier 3 Recovery`
 4. Use the two linked recovery pages plus the existing Quantum Table addendum as the confirmed cross-reference set. Preserve statuses and source distinctions. Link existing Drive masters instead of duplicating their content.
 5. Update the existing media catalog only for assets actually inspected in Drive. Preserve its schema. Record actual source file IDs, title, speaker/creator, date, role, version, approval/review status and master relationship where supported.
-6. Locate and catalog the uploaded image references below only if matching originals / intended Drive copies are actually present. Do not re-upload ChatGPT attachments, replace originals or invent file IDs.
+6. Locate and catalog the owner-supplied image references from the source conversation/private inventory only if matching originals or intended Drive copies are actually present. Exact attachment filenames are intentionally omitted from this public handoff under the current preservation/privacy order. Do not re-upload ChatGPT attachments, replace originals or invent file IDs.
 7. Report exact Google file IDs, native links, catalog rows changed, before/after status and NOT FOUND / ACCESS BLOCKED / AMBIGUOUS results.
 
 ### Image references to locate
 
-These are filenames supplied in the recent ChatGPT conversation windows. This list does not assert they are already in Drive.
+This public handoff records **25 supplied conversation-upload image references** across two groups. Exact filenames have been withheld from the public GitHub copy under the 29 November preservation/privacy order. Retrieve names only from the owner-held source conversation or private inventory; this record does not assert that matching originals or intended Drive copies exist.
 
-**Earlier upload group:**
-- `ChatGPT Image Nov 20, 2026, 07_18_35 AM.png`
-- `ChatGPT Image Nov 20, 2026, 07_21_19 AM.png`
-- `RiniQ.jpg`
-- `STELLAR_CUDDLERS_ORANGE_HEAT_EMBEDDED_03(3).JPEG`
-- `generate-armature-castle-modular-construction-shee(2).jpg`
-- `9rLB8.jpg`
-- `ENoDD.jpg`
-- `nyaFe.jpg`
-- `60430AF7-D773-4D02-8B84-E21289028AB0(1).PNG`
+- Earlier upload group: **9** references.
+- Latest upload group: **16** references.
+- Total: **25** supplied filenames.
+- A separate QC report mentioned **7** images within a narrower search scope. That count does not replace or reduce the 25-file source list.
 
-**Latest upload group:**
-- `STELLAR_CUDDLERS_ORANGE_HEAT_EMBEDDED_03(4).JPEG`
-- `IMG_4105.PNG`
-- `568F2ACE-29E9-428E-94C9-514F9343F154(1).PNG`
-- `Crystal-Gold Wormhole Growth Atlas(1).png`
-- `page_011(1).jpg`
-- `Quartz-to-fairy android transformation sheet(1).png`
-- `60430AF7-D773-4D02-8B84-E21289028AB0(2).PNG`
-- `generate-armature-castle-modular-construction-shee(3).jpg`
-- `ChatGPT Image Nov 20, 2026, 07_22_01 AM.png`
-- `ChatGPT Image Nov 20, 2026, 07_21_07 AM.png`
-- `META_REVIEW__044_gertech_display_github_repo_1_platonic_solids_full_set(1).webp`
-- `ChatGPT Image Nov 20, 2026, 07_17_25 AM.png`
-- `ChatGPT Image Nov 20, 2026, 07_17_32 AM.png`
-- `ChatGPT Image Nov 20, 2026, 07_17_39 AM.png`
-- `ChatGPT Image Nov 20, 2026, 07_17_44 AM.png`
-- `ChatGPT Image Nov 20, 2026, 07_17_52 AM.png`
-
-There are 25 supplied conversation-upload filenames across both groups. A separate QC report mentioned seven images in its narrower search scope; that count must not silently replace the 25-file list. If Gemini can access only a particular shared chat or subset, state exactly what it opened.
+No image files were moved, uploaded, replaced or deleted by this text-only redaction. Do not infer Drive presence, approval status or file IDs from the counts.
 
 ## D. Preserve unresolved and conflicting records
 
@@ -90,7 +69,7 @@ There are 25 supplied conversation-upload filenames across both groups. A separa
 - **Tier 3 scale figures:** Human 1.8 m, Rabbit robot 2.5 m, Tiger robot 4.0 m, Bull robot 4.5 m, Construction platform 12.0 m are illustrated reference callouts, not measured engineering specifications.
 - **Microbo:** role/specification not found in checked records; leave UNRESOLVED.
 - **VA005 / VA009:** owner-reported Drive search found conflicting status statements. Preserve both with provenance; do not resolve without Ryan.
-- **Shared ChatGPT link:** QC reports `6b086369-3780-83e8-967a-68b9fba0e655` could not be opened. Contents are NOT VERIFIED. Do not reconstruct it from a summary. ChatGPT must provide readable source text before it can be incorporated.
+- **Shared ChatGPT link:** QC reports an owner-held ChatGPT share reference that could not be opened; its identifier is withheld from this public handoff. Contents are NOT VERIFIED. Do not reconstruct it from a summary. ChatGPT must provide readable source text before it can be incorporated.
 
 ## E. Other agent lanes
 
@@ -111,6 +90,6 @@ There are 25 supplied conversation-upload filenames across both groups. A separa
 
 ## Explicit limits
 
-This order authorizes one additive Google-native QC/recovery document and necessary updates to the existing catalog. It does **not** authorize mass moves, deletion, renaming, folder restructuring, or changes to the existing World Bible, ORDERS, META Router or protected instructions.
+At the time it was written, this 26 November order proposed one additive Google-native QC/recovery document and necessary updates to the existing catalog. Those Drive creation/edit actions are now **PAUSED** by the 29 November preservation order. Do not execute them until the Captain explicitly resumes them. The current order does **not** authorize moves, deletion, renaming, folder restructuring, permission changes, or changes to the existing World Bible, ORDERS, META Router or protected instructions.
 
 ChatGPT did not open or edit Google Drive in this pass. The inaccessible share contents remain blocked. No code, game mechanics, art, film assets or canon are changed by this handoff.
