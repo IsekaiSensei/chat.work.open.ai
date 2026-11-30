@@ -12,7 +12,7 @@ The Captain intends to wipe Google Drive after the contents have been downloaded
 
 This order supersedes the earlier general Drive-cleanup priority in `GEMINI.md`. It also pauses the Google-native essay/index/synthesis work authorized by Issue #20 until the Captain says to resume. Preserve Issue #20 and its history; do not erase or rewrite its earlier orders.
 
-**Gemini / CO is the sole operator of Google Drive. ChatGPT / XO will not connect to, browse, search, read, create, edit, move, rename, share, reorganize, or delete Google Drive content.** XO's lane is GitHub: maintain this handoff, keep the public/private boundary intact, and review CO's reported receipts. A GitHub handoff is not proof CO has read or accepted it.
+**Gemini / CO is the main Google Drive operator and primary steward. Meta may make specific Drive changes only when XO directs them and the Captain's current authorization permits; XO scopes Meta's task, but delegation does not transfer primary stewardship from Gemini.** ChatGPT / XO does not itself operate Google Drive; XO's lane is GitHub: maintain this handoff, keep the public/private boundary intact, and review CO's reported receipts. The active preservation hold below governs all operators and does not authorize Meta to move, rename, share, reorganize, or delete Drive content. A GitHub handoff is not proof CO has read or accepted it.
 
 CO's authorized Drive actions for this order are limited to inventory, read-only inspection, and preparing/exporting downloadable preservation copies. Do not perform housekeeping while preparing the export.
 
