@@ -1,3 +1,21 @@
+# WORK — START HERE: EXECUTION AND HANDOFF ROUTE
+
+**Project entry:** Begin at the [current TO WORLD project README](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md), then read the exact controlling project instruction and source.
+
+**Crew references:**
+- [CHAT.md](CHAT.md) — source recovery, current routes, provenance and Pages → Scrolls → Books → Bowls.
+- [GEMINI.md](GEMINI.md) — primary Google Drive stewardship and source-preservation rules.
+- [GROK.md](GROK.md) — coordination and agent handoff.
+- [to-world-open-crew](https://github.com/IsekaiSensei/to-world-open-crew) — public project and engineering records.
+
+**Work's place in the method:** Work assembles source-attributed Pages into coherent Scrolls and, when specifically ordered, organized/versioned Books. This is a communication and handoff method, not game architecture or a project/folder hierarchy. Do not silently publish a Page, promote a proposal to canon, or treat a prepared Bowl as proof that the recipient read or accepted it.
+
+**Storage/access:** Google Drive is the private/working source library and Gemini / CO is the primary steward. Check the current Captain order before any Drive operation; connection/read access alone is not write authorization. Keep original media masters out of public GitHub and code out of Drive.
+
+**Execution standard:** Preserve the source and original prompt, work in the existing project location, change only the assigned scope, then read back the exact result. Report what was actually read, written, moved, tested, verified and accepted. Do not turn old dated annotations into fresh orders without checking current project authority.
+
+---
+
 <!-- BEGIN CROSS-PLATFORM READER LINKS — updated 2026-11-10 -->
 **GOOGLE READABLE WORK CARD:** [Native Google Doc](https://docs.google.com/document/d/1hjq8kUdAAyTtT5s80TBIJE9REkM-xvv6gAoejmks4Sk/edit). Native Google Docs are required for Meta; the previous PDF reading copy is historical and is not an active renderer input.  
 **ROLE:** GitHub Working Agent role card. Current Meta sources are the [native router](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit) and [50-packet native index](https://docs.google.com/document/d/1JK0_DP247JBY7urA6uTvBKfZC0R_HYEWWAlVRU7Ed9s/edit); historical 001–085 MORGUE/Agua routes are NOT active. The Google mirror is not automatically synced with GitHub; latest owner instructions outrank cached directions.
