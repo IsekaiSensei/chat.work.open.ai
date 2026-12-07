@@ -1,3 +1,21 @@
+# GROK — START HERE: COORDINATION ROUTE
+
+**Current project map:** Start at the [public TO WORLD project README](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md). Use the exact project specification or issue for the assigned task. This `GROK.md` is an agent coordination/reference card; its dated notes are not a blanket list of active assignments.
+
+**Working references:**
+- [CHAT.md — source recovery, current routes and Pages → Scrolls → Books → Bowls](CHAT.md)
+- [GEMINI.md — Google Drive source-library stewardship](GEMINI.md)
+- [Public TO WORLD project and code](https://github.com/IsekaiSensei/to-world-open-crew)
+- [Public project doorway](https://github.com/IsekaiSensei/chat.work.open.ai)
+
+**Storage and access:** Google Drive is the private/working source library; Gemini / CO is its primary steward. Grok's current task-specific instructions limit private Drive access; do not bypass them. Use public GitHub material for public-source review, and request a source-backed, public-safe handoff from the assigned steward when private evidence is required. A connection or successful read does not itself grant permission to change, export or publish a source.
+
+**Information method:** Pages → Scrolls → Books → Bowls organizes source material and agent handoffs. It is not game architecture or a game mechanic. Grok coordinates the handoff and reports receipts; coordination is not owner approval or permission to merge. Use the definitions in [CHAT.md](CHAT.md).
+
+**Before acting:** Read the current project README, the specific controlling source, and any current owner task. Preserve source distinctions. Treat old dated notes as history unless a current instruction explicitly reactivates them. Report READ / FOUND / PROPOSED / TESTED / BLOCKED separately; never claim acceptance, runtime success or delivery without evidence.
+
+---
+
 > **PUBLIC-REPO PRIVACY QC — UPDATED 1 DECEMBER 2026:** This repository is public. Owner-private Drive/Docs links, archive filenames, file IDs, exact asset inventories, private asset identifiers and private archive checksums are withheld from current public handoffs. The current bodies and comments in issues #10–#12 have been redacted; older saved captures may still contain historical pointers and are not current source links. Obtain private source material only through the owner's assigned private-source process. A posted instruction is not proof another agent can access, read or accept the source.
 
 > **29 NOVEMBER 2026 — ARCHIVED BRAINSTORM / INVENTORY BOUNDARY.** The `brainstorm/` directory was intentionally removed from public `main` in commit `05875c5bd6bfc01ecc1390bd4575f6715c9bb4d1`. The last complete pre-removal snapshot is read-only at https://github.com/IsekaiSensei/chat.work.open.ai/blob/7f6307fedb48ca603448672cc854014a503f98af/brainstorm/GERTECH_SHARED_BRAINSTORM_2026-11-10.md. Older instructions below to add to the shared file are historical; do not append to, restore or recreate that path. The older ZIP recommendation below is historical; use the current Godot handoff for public-safe source status and obtain private source material only through the owner's assigned private-source process. Do not publish private archive names, IDs, URLs or checksums. The current Aqua Workshop uses a local `WorldSeed.inventory`; the universal cross-game backpack bridge remains unresolved. The proposed Construction DNA / Foundry adapter below is not evidence that this bridge is implemented. See the [26 November Game Task Register](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md).
