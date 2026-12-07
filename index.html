@@ -1,25 +1,186 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TO WORLD</title>
-<meta name="description" content="TO WORLD — a shared creative universe built through stories, worlds, games, science and making.">
-<style>
-:root{color-scheme:dark;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-body{margin:0;background:#101418;color:#edf1f4;line-height:1.6}
-main{max-width:900px;margin:12vh auto;padding:2rem}
-h1{font-size:clamp(3rem,9vw,6rem);line-height:1;margin:0 0 1.5rem;letter-spacing:-.06em}
-p{max-width:58ch;font-size:1.15rem;color:#c6d0d8}
-footer{margin-top:4rem;border-top:1px solid #39434c;padding-top:1rem;color:#9eabb5;font-size:.9rem}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="description" content="TO WORLD is an interconnected gaming system that connects with movies and film. Explore its shared-world design, GERTECH game development, modular construction, technical specifications and cinematic objective.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TO WORLD | Games, GERTECH and Film">
+  <meta property="og:description" content="An interconnected gaming system that connects with movies and film. Explore the public project records, source code, game designs and technical specifications.">
+  <title>TO WORLD | Interconnected Games, GERTECH and Film</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #101418;
+      color: #edf1f4;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      --muted: #aab6c0;
+      --line: #34414b;
+      --panel: #171f25;
+      --accent: #8fd6d0;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; line-height: 1.65; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:hover { color: #c5fff6; }
+    .wrap { width: min(var(--max), calc(100% - 2.5rem)); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .topbar { min-height: 70px; display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; }
+    .brand { color: #edf1f4; font-size: .95rem; font-weight: 800; letter-spacing: .12em; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: 1.15rem; }
+    nav a { color: var(--muted); font-size: .9rem; text-decoration: none; }
+    nav a:hover { color: #fff; }
+    .hero { padding: clamp(4rem, 9vw, 7.5rem) 0 4rem; }
+    .eyebrow { color: var(--accent); font-size: .78rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { max-width: 900px; margin: .75rem 0 1.25rem; font-size: clamp(2.8rem, 8vw, 6.5rem); line-height: .99; letter-spacing: -.065em; }
+    .lead { max-width: 780px; margin: 0; color: #d2dbe1; font-size: clamp(1.15rem, 2.4vw, 1.45rem); line-height: 1.55; }
+    .hero-note { max-width: 720px; margin-top: 1.4rem; color: var(--muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: 2rem; }
+    .action { display: inline-block; padding: .72rem 1rem; border: 1px solid #668b8b; border-radius: 8px; color: #eafffc; text-decoration: none; font-weight: 700; }
+    .action.primary { background: #b5e7df; color: #101819; border-color: #b5e7df; }
+    section { padding: 3.6rem 0; border-top: 1px solid var(--line); }
+    h2 { margin: 0 0 .6rem; font-size: clamp(1.7rem, 4vw, 2.5rem); letter-spacing: -.035em; }
+    .section-intro { max-width: 760px; color: var(--muted); margin: 0 0 1.8rem; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .card { min-width: 0; padding: 1.3rem; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+    .card h3 { margin: .15rem 0 .55rem; font-size: 1.16rem; }
+    .card p { margin: 0 0 .9rem; color: #c3cdd4; }
+    .kicker { color: var(--accent); font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .status { display: inline-block; margin: .15rem 0 .85rem; padding: .18rem .5rem; border: 1px solid #64717a; border-radius: 999px; color: #d7e0e5; font-size: .72rem; }
+    .links { display: flex; flex-wrap: wrap; gap: .55rem 1rem; font-size: .92rem; }
+    .wide { grid-column: 1 / -1; }
+    .principles { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; margin-top: 1.4rem; }
+    .principle { padding-top: .85rem; border-top: 2px solid #536a70; }
+    .principle strong { display: block; margin-bottom: .3rem; }
+    .principle span { color: var(--muted); font-size: .94rem; }
+    .review { padding: 1.4rem; border: 1px solid var(--line); border-radius: 12px; background: #141b20; }
+    .review p { margin: .3rem 0; color: #c3cdd4; }
+    footer { padding: 2rem 0 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+    @media (max-width: 720px) {
+      .topbar { align-items: flex-start; flex-direction: column; padding: 1rem 0; }
+      .grid, .principles { grid-template-columns: 1fr; }
+      .wide { grid-column: auto; }
+    }
+  </style>
 </head>
 <body>
-<main>
-<h1>TO WORLD</h1>
-<p>One shared universe expressed through stories, worlds, games, science, invention and the process of making.</p>
-<p>This is the public doorway. The working library, source conversations, drafts and production records remain in their own workspace and are not mirrored here.</p>
-<footer>TO WORLD · Public site</footer>
-</main>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#top" aria-label="TO WORLD home">TO WORLD</a>
+      <nav aria-label="Main navigation">
+        <a href="#project">Project</a>
+        <a href="#work">Explore the work</a>
+        <a href="#review">Review the records</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero" id="project">
+      <div class="eyebrow">A connected world · games · making · cinema</div>
+      <h1>TO WORLD</h1>
+      <p class="lead">An interconnected gaming system that connects with movies and film.</p>
+      <p class="hero-note">TO WORLD is the shared world seed: different games, tools, stories and forms of participation are intended to affect one connected world. <strong>READY MAKER ONE</strong> is the MMORPG and film project that gives an audience a recognizable way into that larger system. They are related, not interchangeable.</p>
+      <div class="actions">
+        <a class="action primary" href="https://github.com/IsekaiSensei/to-world-open-crew">Explore the public project repository</a>
+        <a class="action" href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md">Read the current project entry point</a>
+      </div>
+      <div class="principles" aria-label="Project principles">
+        <div class="principle"><strong>One shared world</strong><span>Different interfaces contribute to the same world identity and history.</span></div>
+        <div class="principle"><strong>Build, don't just depict</strong><span>Modular construction connects geometry, materials, function and assembly.</span></div>
+        <div class="principle"><strong>Play can become cinema</strong><span>Player-created history is a source for later cinematic storytelling.</span></div>
+      </div>
+    </div>
+
+    <section id="work">
+      <div class="wrap">
+        <h2>Explore the work</h2>
+        <p class="section-intro">These links lead to the public project records. Each record identifies whether it describes a design objective, a technical specification, source code or a verified result.</p>
+        <div class="grid">
+          <article class="card">
+            <div class="kicker">Project hub</div>
+            <h3>TO WORLD Open Crew</h3>
+            <span class="status">Active public design and code repository</span>
+            <p>The current engineering entry point for shared-world design, modular systems, game interfaces, technical records, source code and project handoffs.</p>
+            <div class="links"><a href="https://github.com/IsekaiSensei/to-world-open-crew">Repository</a><a href="https://github.com/IsekaiSensei/to-world-open-crew/commits/main">Commit history</a></div>
+          </article>
+
+          <article class="card">
+            <div class="kicker">Game + film objective</div>
+            <h3>READY MAKER ONE</h3>
+            <span class="status">Long-term project objective</span>
+            <p>A persistent, open-contribution MMORPG concept in which what players actually do creates world history that can later be shaped into a professionally directed film or series.</p>
+            <div class="links"><a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/PROJECT_OBJECTIVE.md">Read the objective</a></div>
+          </article>
+
+          <article class="card">
+            <div class="kicker">Godot development</div>
+            <h3>GERTECH Aqua Workshop + Forge Loft</h3>
+            <span class="status">Public source · runtime verification pending</span>
+            <p>The Godot source includes a walkable workshop, WorldSeed systems, construction tools and TETRAFORGE. The current handoff identifies TETRAFORGE as the playable minigame in this source baseline and lists engine-runtime checks still to be completed.</p>
+            <div class="links"><a href="https://github.com/IsekaiSensei/to-world-open-crew/tree/main/godot/GERTECH_Aqua_Workshop">Godot source tree</a><a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/game/GODOT_CURRENT_BUILD_HANDOFF.md">Build and verification handoff</a></div>
+          </article>
+
+          <article class="card">
+            <div class="kicker">Roblox / Luau</div>
+            <h3>GERTECH Roblox</h3>
+            <span class="status">Separate port · Godot remains source of truth</span>
+            <p>A Rojo-based Roblox/Luau build of the GERTECH multiplayer manufacturing game. Its README distinguishes playable, stand-in, scenery and placeholder systems, and explains the limits of persistence verification.</p>
+            <div class="links"><a href="https://github.com/IsekaiSensei/gertech-roblox">Roblox repository</a><a href="https://github.com/IsekaiSensei/gertech-roblox/blob/main/README.md">Run instructions and status</a></div>
+          </article>
+
+          <article class="card">
+            <div class="kicker">Shared technical contract</div>
+            <h3>Game standards + universal data schema</h3>
+            <span class="status">Specification · integration status is explicit</span>
+            <p>Portable item and inventory structures, spawning, world-local spawn points, transitions and persistence. The documents distinguish the intended shared contract from integrations that have not yet been verified.</p>
+            <div class="links"><a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/GAME_STANDARDS.md">Game standards</a><a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/UNIVERSAL_GAME_SCHEMA.json">JSON schema</a><a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/UNIVERSAL_GAME_EXAMPLE.json">Example data</a></div>
+          </article>
+
+          <article class="card">
+            <div class="kicker">Public collaboration</div>
+            <h3>Design decisions and development trail</h3>
+            <span class="status">Inspectable public record</span>
+            <p>Project decisions, corrections, specifications and handoffs are maintained with their scope and status. A design record is not presented as proof that a feature has shipped.</p>
+            <div class="links"><a href="https://github.com/IsekaiSensei/to-world-open-crew/issues">Project issues</a><a href="https://github.com/IsekaiSensei/to-world-open-crew/commits/main">Development history</a></div>
+          </article>
+
+          <article class="card wide">
+            <div class="kicker">Products and real-world making</div>
+            <h3>Physical work connected to digital work</h3>
+            <p>The project is intended to connect real products and making with the supporting design, fabrication and shared-world records. Product pages can link back to the relevant public project evidence; this hub can link forward to product pages as their public sources are released. Private source material and unapproved product details are not published here.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="review">
+      <div class="wrap">
+        <h2>Review the work directly</h2>
+        <p class="section-intro">For employers, collaborators and technical reviewers, the source repositories are the evidence. Start with the current README, then inspect the relevant source tree, design record, commit history and verification notes.</p>
+        <div class="review">
+          <p><strong>Design objective</strong> is labelled separately from implemented functionality.</p>
+          <p><strong>Specifications and examples</strong> describe intended data and behavior; they are not runtime proof.</p>
+          <p><strong>Verification notes</strong> identify what has been checked and what remains unverified.</p>
+          <p><strong>Private creative source material</strong>, original media and the controlling World Bible remain in their designated private workspace unless specifically approved for publication.</p>
+        </div>
+        <div class="actions">
+          <a class="action primary" href="https://github.com/IsekaiSensei/to-world-open-crew">Open TO WORLD source</a>
+          <a class="action" href="https://github.com/IsekaiSensei/gertech-roblox">Open GERTECH Roblox source</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      TO WORLD · Public project index · Source records and implementation status are maintained in the linked repositories.
+    </div>
+  </footer>
 </body>
 </html>
