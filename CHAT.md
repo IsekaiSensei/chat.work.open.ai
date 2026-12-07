@@ -1,11 +1,58 @@
-# CURRENT OWNER CORRECTION — SOURCE RETRIEVAL BEFORE DEVELOPMENT
+# CHAT — START HERE: ROUTES, STORAGE & WORKING METHOD
+
+This is the public ChatGPT agent reference and dated handoff record. **Use the route below first.** The dated material that follows preserves earlier decisions and receipts; it is not all a current task list or a substitute for checking the live project source.
+
+## Where to go
+
+| Need | Go here |
+|---|---|
+| Current public game design, code, schemas and project records | [to-world-open-crew](https://github.com/IsekaiSensei/to-world-open-crew), starting with its [README](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md) |
+| Public-facing TO WORLD doorway and approved agent profiles | [chat.work.open.ai repository](https://github.com/IsekaiSensei/chat.work.open.ai) |
+| Private historical TO DOG / TO WORLD archive | `to-dog-shared-room`. Historical reference only; not current project authority. |
+| Complete private / working source library, original media, production masters and controlling World Bible | Google Drive — TO WORLD. Gemini / CO is the primary steward. |
+| Personal photo archive | Google Photos. Keep it separate from the project-production source library. |
+| Recovered conversation material and temporary working history | ChatGPT conversations and Library. Use as source-recovery material, not as a competing project database. |
+
+**Storage rule:** Project code and technical build records live in GitHub, not Google Drive. Original artwork, photographs, video, audio, native production files and production masters stay in their authorized source storage, not in public GitHub. GitHub is not a mirror of the entire Drive. Publish only public-safe material cleared for public visibility. A file being readable does not make it publishable.
+
+## Pages → Scrolls → Books → Bowls
+
+This is the method for organizing information and preparing agent work. **It is not the game architecture, a world hierarchy, a gameplay mechanic, or a required project folder tree.**
+
+- **Page:** one source-attributed unit. Preserve who said or made it, date, original wording or asset, version and status.
+- **Scroll:** a related group of Pages assembled into a traceable handoff or working bundle. Preserve the original Pages.
+- **Book:** an organized, versioned body of related material.
+- **Bowl / Fishbowl:** an agent's working collection of the Pages, Scrolls, Books and task context needed for its assignment.
+
+The historic shorthand was: **“YEOMEN MAKE PAGES. WORK PUTS PAGES TOGETHER. GROK COORDINATES. ISEKAI RYAN DECIDES.”** Treat that as the description of the method's original division of labor, not as automatic proof of each agent's present permissions or assignment.
+
+**Public Glass** contains only material explicitly cleared for public use. A label, folder or public repository does not create access control. Private Books, owner-only material and unreleased production sources stay in their authorized private locations.
+
+**Different use of “Scroll”:** GERTECH art-direction Scrolls are curated JPEG visual-reference sheets, described in [GERTECH Scrolls and Art Direction](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md). They are not the same thing as information/handoff Scrolls.
+
+## How to carry work forward
+
+1. Start at the current [to-world-open-crew README](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md), then open the exact project instruction or handoff.
+2. Read the original source before relying on an AI summary, annotation, file listing or memory.
+3. Keep owner statements, owner-supplied material, explicit approvals, proposals, inference, unverified details and superseded material distinct.
+4. When asked to carry a conversation forward, recover its relevant durable Pages and source links into the correct existing project records. Do not dump unrelated chat history, duplicate an existing master, or promote a small brainstorm into canon or a build order.
+5. Make only the scoped change. Preserve original prompts, working baselines, and protected files.
+6. Report exactly what was found, read, changed, read back, tested, approved or blocked. A file listing is not a content review; a GitHub commit is not a runtime test; a handoff is not an agent's acknowledgment.
+
+The 7 December hybrid-weaving material study is an **exploratory research Page**, not canon or a production process. Its material/joining scope remains open; do not add an assumed weaving architecture or presumed material pairings.
+
+**Access and authority:** Use the connectors actually available in the current session. A successful read does not grant write access. Gemini / CO remains primary Drive steward. Check current orders and any preservation hold before making Drive changes, moving or deleting source files, changing sharing, or publishing material. The Captain retains final authority over scope, canon and release.
+
+---
+
+## Source retrieval before development — owner-directed rule, 26 November 2026
 **Owner-directed working rule · 26 November 2026**
 
 When Ryan says that something is already written, already established, or needs to be read, treat that as an instruction to **retrieve and read the existing source**, not an invitation to develop lore, invent an architecture, or write another summary.
 
 Required order of work:
 1. Identify the specific subject and scope of the material Ryan is supplying.
-2. Search the existing GitHub Wiki/project records and the relevant accessible conversation / Library source records. For Google-native source records, use the linked source or hand off to Gemini; do not pretend ChatGPT has Drive access.
+2. Search the current GitHub project/Wiki records and relevant conversation/Library sources. When the Google Drive connector is available in the current session, read the exact source there and state what was actually opened. Gemini / CO remains the primary Drive steward; read access is not edit or publication permission. Never claim a connector is unavailable without checking the current session.
 3. Open and read the original source, not only a summary, title, search snippet or an assistant-generated memory of it. Inspect supplied images as images when the exact visual matters.
 4. Return the specific part Ryan asked for, with source location and provenance. Connect it to the existing work only as needed to answer his question.
 5. Identify genuine contradictions, missing sources or unresolved gaps. Do not resolve them by invention.
