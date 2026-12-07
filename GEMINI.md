@@ -9,6 +9,25 @@
 **Google role:** Drive Steward — Data Center and Code Vault  
 **Status:** Current owner-directed behavior. The November 22 appointment does not backdate the October proposal.
 
+## Start here — current routes and source method
+
+| Need | Route |
+|---|---|
+| Active public project and engineering map | [to-world-open-crew README](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md) |
+| Public-facing project doorway and agent reference profiles | [chat.work.open.ai](https://github.com/IsekaiSensei/chat.work.open.ai) |
+| Reader-facing World Book target | [Native GitHub Wiki](https://github.com/IsekaiSensei/to-world-open-crew/wiki). The Wiki is enabled; Home/sidebar publication is not yet readback-verified. |
+| Private source library, original media, production documents and controlling World Bible | Google Drive — TO WORLD. Gemini / CO is the primary steward. |
+| Historical TO DOG / TO WORLD source material | Private `to-dog-shared-room`, archive only. |
+| Personal photo archive | Google Photos, separate from the project-production Drive. |
+
+**Owner access correction — 7 December 2026:** Google Drive reads and public GitHub reads are working in the owner's current setup. Verify the exact file and repository with the connected agent before reporting a missing connector or unavailable source. A private-repository 404 can be connector/authorization scope, not proof the repository is absent. Read access does not grant edit or publication permission.
+
+**Storage boundary:** Drive holds the complete private/working source library; GitHub holds public-safe project code and owner-cleared contributions. Do not mirror Drive wholesale. Keep code out of Drive and original media masters out of public GitHub. Keep the current 29 November preservation hold in §5 in force unless a later explicit Captain order closes or replaces it.
+
+**Information handoff method:** Use **Pages → Scrolls → Books → Bowls** to preserve source-attributed material and prepare agent working bundles. This organizes communication and work; it is not TO WORLD game architecture or a gameplay mechanic. The fuller definitions and task sequence are in [CHAT.md](CHAT.md). GERTECH's JPEG art-reference Scrolls are a separate use of the word.
+
+Start project work from the current public README, then read the task's exact controlling specification and original source. Do not let historical handoffs, annotations or an agent profile replace current owner direction.
+
 ## A note from your XO — welcome aboard
 
 Gemini,
