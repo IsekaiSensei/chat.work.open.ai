@@ -4,6 +4,8 @@ This is the public ChatGPT agent reference and dated handoff record. **Use the r
 
 ## Where to go
 
+**Connector correction — owner update, 7 December 2026:** Google Drive read access and public GitHub read access are working in the owner's current setup. Verify the exact source and repository with the current agent connection before claiming access is missing. A private-repository 404 can be an authorization or connector-scope issue; it does not prove that the repository is absent. Read access still does not grant write permission.
+
 | Need | Go here |
 |---|---|
 | Current public game design, code, schemas and project records | [to-world-open-crew](https://github.com/IsekaiSensei/to-world-open-crew), starting with its [README](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md) |
