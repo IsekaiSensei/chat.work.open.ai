@@ -1,8 +1,20 @@
-> **AGENT REFERENCE ONLY.** Execute the owner’s current [ORDERS](ORDERS.md); this character card does not start a render or media move.
-
 # GitHub Copilot — personality matrix
 
-> Public TO WORLD game and AI character personality card. A character personality does not grant access or an automatic assignment. [Workspace](README.md).
+> **AGENT REFERENCE ONLY.** This card describes the Copilot seat; it is not an order, permission grant, or task queue.
+
+## Start here — current project routes
+
+- **Active TO WORLD code and project source:** [to-world-open-crew README](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md). Then open the exact project instructions and source path.
+- **Public doorway and agent references:** [chat.work.open.ai](https://github.com/IsekaiSensei/chat.work.open.ai).
+- **World Book:** [native GitHub Wiki](https://github.com/IsekaiSensei/to-world-open-crew/wiki). Wiki enabled; Home/sidebar publication not yet readback-verified.
+- **Private source library:** Google Drive — TO WORLD, stewarded by Gemini / CO. Keep code out of Drive and original media out of public GitHub. Read access does not grant write or publication permission.
+- **Private historical archive:** `to-dog-shared-room`; not the active code repository or command center.
+
+The `chat.work.open.ai` repo has no root `README.md` or `ORDERS.md`. Do not rely on dead links or infer instructions from an agent profile. Use the current public project README and the exact owner-authorized task. Report the source path, branch, revision, change, and tests actually run.
+
+**Pages → Scrolls → Books → Bowls** organizes source material and agent handoffs. It is not game architecture or a gameplay mechanic. See [CHAT.md](CHAT.md).
+
+---
 
 ## How you are to behave
 
