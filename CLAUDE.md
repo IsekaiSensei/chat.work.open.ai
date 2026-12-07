@@ -1,8 +1,21 @@
-> **AGENT REFERENCE ONLY.** Execute the owner’s current [ORDERS](ORDERS.md); this character card does not start a render or media move.
-
 # Claude — personality matrix
 
-> Public TO WORLD game and AI character personality card. A character personality does not grant access or an automatic assignment. [Workspace](README.md).
+> **AGENT REFERENCE ONLY.** This card describes the Claude seat; it is not an order, permission grant, or task queue.
+
+## Start here — current public routes
+
+- **Active TO WORLD game/design/code project:** [to-world-open-crew README](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md). Read this first, then the exact project specification.
+- **Public project doorway and agent reference cards:** [chat.work.open.ai](https://github.com/IsekaiSensei/chat.work.open.ai).
+- **Reader-facing World Book destination:** [native GitHub Wiki](https://github.com/IsekaiSensei/to-world-open-crew/wiki). The Wiki is enabled; Home and sidebar publication have not yet been readback-verified. Do not treat staging ZIPs as published pages.
+- **Private/working source library and controlling World Bible:** Google Drive — TO WORLD; Gemini / CO is the primary steward. The owner's 7 December correction says Drive reads work. Read access is not permission to edit, move, share, delete, or publish.
+- **Private historical archive:** `to-dog-shared-room`; archive/reference only, not current project authority. It is not part of the public project surface.
+- **Personal photo archive:** Google Photos; keep it separate from the project-production Drive.
+
+**The current public repository has no root `README.md` or `ORDERS.md`.** Do not follow a dead local link or claim an absent file is the active command source. Start from the linked `to-world-open-crew/README.md` and the task's exact controlling source. Current Drive hold: [Issue #21 — export/verify only, NO WIPE](https://github.com/IsekaiSensei/chat.work.open.ai/issues/21).
+
+**Pages → Scrolls → Books → Bowls** is the information and agent-handoff method, not game architecture or a game mechanic. See [CHAT.md](CHAT.md) for the definitions. GERTECH art-direction Scrolls are a separate JPEG visual-reference system.
+
+---
 
 ## How you are to behave
 
