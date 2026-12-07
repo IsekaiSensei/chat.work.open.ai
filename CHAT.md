@@ -28,7 +28,7 @@ This is the method for organizing information and preparing agent work. **It is 
 
 The historic shorthand was: **“YEOMEN MAKE PAGES. WORK PUTS PAGES TOGETHER. GROK COORDINATES. ISEKAI RYAN DECIDES.”** Treat that as the description of the method's original division of labor, not as automatic proof of each agent's present permissions or assignment.
 
-**Public Glass** contains only material explicitly cleared for public use. A label, folder or public repository does not create access control. Private Books, owner-only material and unreleased production sources stay in their authorized private locations.
+The 15 October fishbowl proposal describes **Glass** for material explicitly cleared for public use and a **dresser/library** for attributed Pages, Scrolls and Books. Preserve that as the proposal's terminology, not proof of a live shelf system or actual access controls. Private Books, owner-only material and unreleased production sources stay in their authorized private locations; a label, folder or public repository does not make private content secure.
 
 **Different use of “Scroll”:** GERTECH art-direction Scrolls are curated JPEG visual-reference sheets, described in [GERTECH Scrolls and Art Direction](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md). They are not the same thing as information/handoff Scrolls.
 
