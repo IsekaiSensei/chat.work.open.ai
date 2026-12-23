@@ -20,7 +20,7 @@
 | Historical TO DOG / TO WORLD source material | Private `to-dog-shared-room`, archive only. |
 | Personal photo archive | Google Photos, separate from the project-production Drive. |
 
-**Owner access correction — 7 December 2026:** Google Drive reads and public GitHub reads are working in the owner's current setup. Verify the exact file and repository with the connected agent before reporting a missing connector or unavailable source. A private-repository 404 can be connector/authorization scope, not proof the repository is absent. Read access does not grant edit or publication permission.
+**Owner access note — 7 December 2026 (historical snapshot, not a current guarantee):** Google Drive reads and public GitHub reads were reported working in the owner's setup on that date. Do not reuse that statement as proof of present access. Verify the exact file, repository, account, and requested operation at the time of work. A private-repository 404 can be connector/authorization scope, not proof the repository is absent. Read access does not grant edit or publication permission. Follow the [Cross-platform Agent Sync Protocol](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/CROSS_PLATFORM_AGENT_SYNC_PROTOCOL.md) for current access diagnosis, handoffs, readback receipts, and reciprocal QC.
 
 **Storage boundary:** Drive holds the complete private/working source library; GitHub holds public-safe project code and owner-cleared contributions. Do not mirror Drive wholesale. Keep code out of Drive and original media masters out of public GitHub. Keep the current 29 November preservation hold in §5 in force unless a later explicit Captain order closes or replaces it.
 
