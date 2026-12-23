@@ -7,6 +7,7 @@
 - [GEMINI.md](GEMINI.md) — primary Google Drive stewardship and source-preservation rules.
 - [GROK.md](GROK.md) — coordination and agent handoff.
 - [to-world-open-crew](https://github.com/IsekaiSensei/to-world-open-crew) — public project and engineering records.
+- [TO DREAM & QIMOTE — Canon and Design Reference](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/canon/TO_DREAM_QIMOTE_FRAMEWORK.md) — additive reference separating established definition, proposed mechanics, and implementation status.
 - [Cross-platform Agent Sync Protocol](https://github.com/IsekaiSensei/to-world-open-crew/blob/main/CROSS_PLATFORM_AGENT_SYNC_PROTOCOL.md) — shared GitHub / Drive boundaries, handoff receipts, access diagnosis, and reciprocal QC.
 
 **Work's place in the method:** Work assembles source-attributed Pages into coherent Scrolls and, when specifically ordered, organized/versioned Books. This is a communication and handoff method, not game architecture or a project/folder hierarchy. Do not silently publish a Page, promote a proposal to canon, or treat a prepared Bowl as proof that the recipient read or accepted it.
