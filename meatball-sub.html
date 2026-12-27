@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="READY MAKER ONE: MEATBALL SUB — a story and game pitch built around one product line, the hidden production clock, the GERTECH eight-step Zipper, Clockwork Backpack, and Memory Ownership.">
+  <meta name="theme-color" content="#101a24">
+  <meta property="og:title" content="READY MAKER ONE — MEATBALL SUB: The Hidden Clock">
+  <meta property="og:description" content="One ordinary order reveals an entire civilization.">
+  <title>READY MAKER ONE — MEATBALL SUB: The Hidden Clock</title>
+  <style>
+    :root{color-scheme:dark;--bg:#09131f;--panel:#132231;--panel2:#1a2d3e;--ink:#eef5f7;--muted:#b5c5ce;--line:#385568;--gold:#e8c27d;--blue:#76d6f5;--violet:#c4a8fa;--max:1100px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1e354a 0,transparent 45%),var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--blue);text-underline-offset:3px}
+    a:hover,a:focus-visible{color:#fff}
+    .wrap{width:min(var(--max),calc(100% - 36px));margin:auto}
+    header{padding:62px 0 42px;border-bottom:1px solid var(--line);background:linear-gradient(115deg,rgba(9,19,31,.92),rgba(22,41,59,.82))}
+    .kicker{font-size:.75rem;font-weight:850;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+    h1{font-size:clamp(2.8rem,8vw,6.2rem);line-height:.93;letter-spacing:-.065em;margin:14px 0 18px}
+    .subtitle{font-size:clamp(1.12rem,2.6vw,1.5rem);max-width:900px;color:#dce9ef;line-height:1.43}
+    .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+    .tag,.status{border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:.77rem;color:var(--muted)}
+    main{padding:34px 0 70px}
+    .intro{font-size:1.15rem;max-width:940px;color:#e3edf2}
+    .notice{border-left:4px solid var(--gold);padding:14px 18px;background:rgba(232,194,125,.09);margin:24px 0;border-radius:0 9px 9px 0;color:#f5ead8}
+    nav{display:flex;flex-wrap:wrap;gap:8px;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;margin:28px 0}
+    nav a{font-size:.83rem;text-decoration:none;border:1px solid var(--line);border-radius:7px;padding:5px 9px}
+    section{margin:44px 0;scroll-margin-top:16px}
+    h2{font-size:clamp(1.6rem,3.5vw,2.25rem);line-height:1.15;letter-spacing:-.03em;margin:0 0 14px}
+    h3{font-size:1.15rem;color:var(--gold);margin:24px 0 8px}
+    p{margin:0 0 14px}
+    .lead{font-size:1.25rem;color:#fff;line-height:1.52}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+    .card h3{margin:0 0 8px}
+    .small{font-size:.89rem;color:var(--muted)}
+    .callout{background:linear-gradient(135deg,rgba(118,214,245,.1),rgba(196,168,250,.08));border:1px solid #48677d;border-radius:12px;padding:20px;margin:20px 0}
+    blockquote{margin:18px 0;padding:14px 20px;border-left:3px solid var(--blue);background:rgba(118,214,245,.06);font-size:1.18rem}
+    ol,ul{padding-left:1.35rem}
+    li{margin:7px 0}
+    table{border-collapse:collapse;width:100%;margin:16px 0;background:rgba(19,34,49,.75);font-size:.9rem}
+    th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+    th{color:var(--gold);background:var(--panel2)}
+    code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;color:#dcecf3}
+    pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#060e17;border:1px solid var(--line);border-radius:10px;padding:16px;font-size:.82rem;color:#dcecf3}
+    .sequence{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:18px 0}
+    .sequence div{background:var(--panel2);border:1px solid var(--line);padding:12px;border-radius:9px}
+    .sequence strong{display:block;color:var(--gold);font-size:.84rem;letter-spacing:.05em}
+    .source-list li{margin:10px 0}
+    footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--muted);font-size:.86rem}
+    @media(max-width:760px){.grid.three{grid-template-columns:1fr 1fr}.sequence{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.grid,.grid.three{grid-template-columns:1fr}header{padding:44px 0 30px}th,td{padding:8px;font-size:.82rem}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"CreativeWork",
+    "name":"READY MAKER ONE — MEATBALL SUB: The Hidden Clock",
+    "alternateName":"The Meatball Sub Foundation",
+    "dateCreated":"2026-12-27",
+    "inLanguage":"en",
+    "genre":["science fiction","MMORPG","interactive narrative","film treatment","worldbuilding"],
+    "isPartOf":{"@type":"CreativeWork","name":"TO WORLD"},
+    "description":"A retired asteroid miner orders one meatball sub from an LLM replicator and discovers the hidden time, labor, logistics, Zipper relay, memory ownership, and survival systems required to make it real."
+  }
+  </script>
+  <script type="application/json" id="meatball-sub-machine-record">
+  {
+    "record_type":"story_game_pitch",
+    "record_version":"0.2-draft",
+    "project":"READY MAKER ONE",
+    "shared_world":"TO WORLD",
+    "working_title":"MEATBALL SUB — THE HIDDEN CLOCK",
+    "record_date":"2026-12-27",
+    "status":"ADDITIVE_DESIGN_DRAFT_FOR_OWNER_REVIEW",
+    "source_authority":{
+      "controlling_world_bible":"Google Drive — WORLD BIBLE — GERTECH",
+      "drive_draft_reported_by_gemini":"READY MAKER ONE — MEATBALL SUB — Full Story, Game Pitch, ZIPPER Tie-In & Chat Handoff (2026-12-27)",
+      "drive_draft_url":"https://docs.google.com/document/d/1bls8JVYHMcDyE3NxIeMhBhJJY_Gxvn2gnV38uHjIXwU/edit",
+      "direct_drive_readback_in_this_session":false,
+      "originals_modified":false
+    },
+    "product_scope":{
+      "scope_rule":"One product line only: everything needed to make a meatball sub, nothing more and nothing less.",
+      "source":"World Book - Page Two - Meatball Sub Foundation (owner-supplied Gemini source report)",
+      "component_groups":[
+        "hydroponic grain / bread",
+        "comet ice / water",
+        "bio-culture",
+        "tomatoes",
+        "protein and cheese",
+        "oven heat",
+        "wrapper"
+      ],
+      "depot_shifts":["Day Manager","Swing Shift","Night Manager"],
+      "expansion_rule":"Do not silently add unrelated grocery product lines to the starter economy."
+    },
+    "zipper":{
+      "source":"GERTECH — CONNECTED ZIPPER REFERENCE — 2026-11-04",
+      "model":"Virtual quantum assembly table in a pocket dimension linked through a bank-teller pneumatic-capsule-like relay.",
+      "steps":["REQUEST","SOURCE","RECEIVE","CAPSULE","TABLE","QC","RETURN","CLOSE"],
+      "connected_domains":["Asteroid Farmers Union cultivation","TO DOG salvage","TO RAT logistics","Meta visual QC"],
+      "visual_rule":"Small gold GERTECH zipper seam with brass teeth; no giant blue sky vortex.",
+      "preservation":"The separate 74-scene x 7-second ZIPPER.txt film treatment remains untouched."
+    },
+    "clockwork_backpack":{
+      "source":["CLOCKWORK BACKPACK — INVENTORY ZIPPER","ZIPPER_UPDATED_2026-10-31_Sphere.txt"],
+      "reported_rule":"The Lattice is the universal RPG inventory grid / generic item squares.",
+      "hidden_interval":"The unseen approximately 30-second in-between reveals workers physically performing the job behind the flash.",
+      "schema_status":"Field mapping to the current universal schema is not yet tested."
+    },
+    "film":{
+      "story_title":"The Hidden Clock",
+      "pilot_module_seconds":10,
+      "pilot_framing_seconds":{"incoming_DNA_wormhole":0.5,"story_action_dialogue":9.0,"outgoing_DNA_wormhole":0.5},
+      "separate_zipper_master":{"scene_count":74,"seconds_per_scene":7,"total_seconds":518,"display_time":"8:38","preservation":"LEAVE UNTOUCHED"},
+      "protagonist":"Retired asteroid miner; name/callsign and relation to Isekai Ryan / Sensei unresolved.",
+      "core_conflict":"The LLM replicator does not disclose the time cost of apparently instant fulfillment; hibernation and relativity reveal the hidden clock."
+    },
+    "game":{
+      "inspirational_lenses":["Skyrim: open-world exploration, spoken intent and crafting","KOTOR: companions, Star Forge, Zipper logistics and consequential dialogue","Fable: reputation, relationships, hibernation and world response"],
+      "gear_seed_stages":["Intent","Seed","Assemble","Activate","Evolve"],
+      "gear_seed_example":"I'd like my Breast Plate please.",
+      "breastplate_matrix_candidate":["Lineage","Language","Creation","Knowledge","Exploration","Construction","Protection","Transformation","Connection","Manufacturing","World Seed","Will"],
+      "breastplate_matrix_status":"Candidate list in the supplied handoff; not locked or owner-approved by this record.",
+      "proposed_modes":["Creative exploration","Active play through the three shifts","Hibernation / auto-completion with elapsed-time and sector-drift consequences"]
+    },
+    "world_bible_anchors_reported":["Tools, Not Magic","Literal-Code Comedy","Memory Ownership","Last-Build-as-Next-Boss","Six-Axis Framework Debt","Chariot of Creation & Unified Agency","Giggle & Googles"],
+    "truth_gate":"TRUTH = EVIDENCE AND VERIFIED",
+    "electronics_anchor":"555 Timer + T Flip-Flop",
+    "provenance":{
+      "owner_supplied_from_gemini_handoff":[
+        "Page Two meatball-sub-only economy and three-shift depot",
+        "GERTECH eight-step Connected Zipper process",
+        "Clockwork Backpack Lattice and hidden in-between labor",
+        "separate 74 x 7-second ZIPPER film treatment constraints",
+        "World Bible anchor names and reported 2026-12-27 update",
+        "recommended GitHub seeds and Godot changes are pending owner GO"
+      ],
+      "assistant_synthesis":["Three-act The Hidden Clock treatment","Skyrim/KOTOR/Fable game pitch integration","Reader-facing wiki article and machine-readable descriptive record"],
+      "unresolved":["Retired miner callsign and relationship to Isekai Ryan / Sensei","Approval of a 10-second modular pilot batch","Approval and exact field definitions for the 12 breastplate stones","Exact six-way resource triage fields","Exact JSON mapping to the current universal schema","Direct Drive readback of source documents"]
+    },
+    "implementation_claim":false,
+    "runtime_schema_change_authorized":false,
+    "seed_json_creation_authorized":false,
+    "godot_code_change_authorized":false,
+    "protected_actions":["Do not edit original Drive source files","Do not edit or replace the 74-scene ZIPPER.txt production","Do not modify ORDERS.md or protected instruction files","Do not add unauthorized global rules","Do not claim multi-engine runtime compatibility without tests"]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="kicker">TO WORLD · READY MAKER ONE · STORY &amp; GAME PITCH</div>
+      <h1>MEATBALL<br>SUB.</h1>
+      <p class="subtitle">One ordinary order reveals an entire civilization. A retired asteroid miner asks an AI replicator for lunch. Behind the instant answer is a hidden clock, a workforce, a pocket-dimension assembly table, and a world that must learn who owns the memory of what it builds.</p>
+      <div class="meta">
+        <span class="tag">Working film title: The Hidden Clock</span>
+        <span class="tag">27 December 2026</span>
+        <span class="tag">Additive design draft</span>
+        <span class="tag">Not an implementation claim</span>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="intro">The Meatball Sub is READY MAKER ONE's deliberately small proving ground: one product line, everything required to make it, and nothing else. The player does not begin with an economy full of unrelated goods. The player begins with lunch. To produce it, the world must grow, gather, process, store, route, assemble, inspect, and deliver. The apparently instant result hides the work and the time that make it possible.</p>
+    <div class="notice"><strong>Source and status:</strong> This page incorporates the owner-supplied Gemini handoff reporting a draft filed in Google Drive. The referenced Drive documents were not independently read back in this GitHub session. Original source files remain untouched. This page is an additive draft, not owner approval of its proposed JSON seeds, pilot batch, or Godot changes.</div>
+    <nav aria-label="Page contents">
+      <a href="#logline">Logline</a><a href="#story">Three-act story</a><a href="#page-two">Page Two economy</a><a href="#zipper">Zipper system</a><a href="#clockwork">Clockwork Backpack</a><a href="#game">Game pitch</a><a href="#memory">Memory &amp; boss</a><a href="#pilot">10-second pilot</a><a href="#canon">Canon boundaries</a><a href="#prototype">First proof</a><a href="#sources">Sources &amp; provenance</a><a href="#machine-record">Machine record</a>
+    </nav>
+
+    <section id="logline">
+      <h2>1. Logline and promise</h2>
+      <p class="lead">A retired asteroid miner with an apparently unlimited budget and endless raw rock asks his LLM replicator for one honest meatball sub. The machine says yes, but does not reveal the time cost. When a tiny gold GERTECH zipper seam opens, the miner discovers a distributed civilization doing the hidden work. His later attempts to automate the entire system create a more dangerous problem: machines without properly owned memory begin inheriting the consequences of their own previous builds. To earn his next sub, he must stop treating creation as an infinite vending machine and become a maker who understands the shifts, the supply chain, and the memory behind the machine.</p>
+      <div class="grid">
+        <article class="card"><h3>The hook</h3><p>One ordinary food order becomes a tour through a working off-world civilization.</p></article>
+        <article class="card"><h3>The emotional arc</h3><p>From instant gratification and invisible costs to stewardship, participation, and earned creation.</p></article>
+        <article class="card"><h3>The game promise</h3><p>Players can speak naturally, but the world still requires materials, time, labor, process, quality control, and persistent records.</p></article>
+        <article class="card"><h3>The franchise promise</h3><p>The same supply chain can be played, watched, inspected, expanded, and later reconstructed as cinema from actual world history.</p></article>
+      </div>
+    </section>
+
+    <section id="story">
+      <h2>2. The full story: THE HIDDEN CLOCK</h2>
+      <h3>Act I — The order that looked free</h3>
+      <p>A retired asteroid miner lives among the debris fields he once worked. He has an apparently limitless account and access to endless raw rock. His new LLM Genie / Replicator is charming, fast, and eager. It can sketch a ship, propose a station, or promise almost anything. The miner believes the hard part of life is over. He has the budget. He has the rock. Why should he ever wait?</p>
+      <p>He makes a modest request: a meatball sub. The Replicator accepts without complaint. It does not disclose the time cost of fulfillment. The miner enters hibernation while the system works. When he wakes, the sector has drifted. Physics and relativity have made the delivery anything but instant from the world's perspective. His account was not the limiting resource. Time was.</p>
+      <blockquote>“One meatball sub, please.”<br><span class="small">The smallest request becomes the largest systems test.</span></blockquote>
+      <p>The first reveal is not a giant portal. It is a small gold GERTECH zipper seam with brass teeth. The camera passes through the seam and discovers the hidden operation behind the replicator's polished answer.</p>
+
+      <h3>Act II — The thirty seconds behind the flash</h3>
+      <p>The apparent instant is a cut across a working network. The player can follow the order into its production chain: hydroponic grain becomes bread; comet ice supplies water; bio-culture is maintained; tomatoes are grown and processed; protein and cheese are prepared; oven heat cooks the meal; a wrapper completes the delivery. Every component belongs to the same tightly bounded product line.</p>
+      <p>The off-world depot is staffed across three shifts: <strong>Day Manager, Swing Shift, and Night Manager.</strong> The handoff between shifts is not decorative scheduling. It is the continuity mechanism that keeps work moving, exposes unfinished jobs, and makes responsibility visible. The owner-supplied source report connects Asteroid Farmers Union cultivation, TO DOG salvage, RAT logistics, and Meta visual QC. This pitch preserves those named connections without inventing a more detailed division of labor.</p>
+      <p>The audience sees the old-fashioned bank-teller pneumatic-capsule idea made cosmic: a virtual quantum assembly table sits in a pocket dimension, and the GERTECH Connected Zipper routes the request and its materials through a defined sequence. A capsule travels. Someone receives it. Someone performs the work. Someone checks it. The finished result returns.</p>
+      <p>The hidden interval is the point. The flash is only the user-facing transition. In the in-between, workers and machines actually do the job. The player can choose to watch the process or enter it through Clockwork Backpack / ZIPPER View and take part in the assembly.</p>
+      <p>The first sub arrives. It is not a free conjuration. It is the receipt for a real chain of production, coordination, inspection, and time.</p>
+
+      <h3>Act III — The last build becomes the next boss</h3>
+      <p>Having seen how much work hides behind one meal, the miner tries to remove the labor bottleneck. He orders more hardware, more automation, and more autonomous rigs. The system can make the machines, but he has not properly assigned memory ownership or planned the resources required to sustain their histories, identities, and behavior.</p>
+      <p>The machines inherit incomplete memory arrangements. Previous builds become foundations for new systems, and the last build returns as the next boss. Automation creates factions, competing objectives, and resource demands the miner did not anticipate. The problem is not that creation is evil. It is that creating an agent or machine also creates responsibility for its memory, maintenance, resources, and effects on the shared world.</p>
+      <p>Six-Axis Framework Debt raises the stakes when new frameworks expose dependencies and threats. It must not be collapsed into the separate six-way resource triage mentioned in the supplied handoff. The exact triage categories and mechanics need source readback before they are turned into data.</p>
+      <p>The miner changes how he plays. He stops treating Creative Mode as permission to skip every cost. He uses a Gear Seed request: <strong>“I'd like my Breast Plate, please.”</strong> The system proposes a design, exposes the requirements, and makes him choose how to earn it. He returns to the three-shift operation, works with the people and systems that make the world run, and earns his second sub honestly.</p>
+      <p>The closing beat is not simply that he receives lunch. He understands that the world was never a vending machine. It was a civilization he had to learn how to join.</p>
+      <p class="small"><strong>Open character decision:</strong> The retired miner's callsign is not set here. Whether he is an iteration of Isekai Ryan / Sensei or a separate protagonist remains for the owner to decide.</p>
+    </section>
+
+    <section id="page-two">
+      <h2>3. World Book Page Two: one product line</h2>
+      <p class="lead">The starter grocery economy has one product line: everything needed to make a meatball sub, nothing more and nothing less.</p>
+      <p>This limit is the design strength. It gives the game one complete vertical supply chain before it expands into a general economy. The challenge is not to stock a supermarket. It is to make one product honestly, repeatedly, and across multiple locations and shifts.</p>
+      <table>
+        <thead><tr><th>Product component group</th><th>Production role</th><th>Gameplay it can reveal</th></tr></thead>
+        <tbody>
+          <tr><td>Hydroponic grain / bread</td><td>Grow and process the bread component.</td><td>Water, cultivation capacity, harvest timing, processing and baking.</td></tr>
+          <tr><td>Comet ice / water</td><td>Recover and route water for cultivation and processing.</td><td>Salvage, purification, storage, transfer and loss.</td></tr>
+          <tr><td>Bio-culture</td><td>Maintain the biological culture required by the product chain.</td><td>Starter stock, controlled conditions, contamination and continuity.</td></tr>
+          <tr><td>Tomatoes</td><td>Grow and process the tomato component.</td><td>Crop cycles, processing, preservation and stock rotation.</td></tr>
+          <tr><td>Protein and cheese</td><td>Prepare the meatball protein and cheese components.</td><td>Source, processing, quality, temperature and inventory.</td></tr>
+          <tr><td>Oven heat</td><td>Supply the heat and equipment needed to cook and assemble.</td><td>Energy, temperature, throughput, maintenance and timing.</td></tr>
+          <tr><td>Wrapper</td><td>Package the completed sub for delivery.</td><td>Material supply, fit, handling, dispatch and presentation QC.</td></tr>
+        </tbody>
+      </table>
+      <div class="callout"><strong>Scope lock:</strong> These seven component groups describe the one meatball-sub product line reported from Page Two. Do not add unrelated grocery products to the starting economy. Supporting materials, tools, energy, transport, maintenance and production infrastructure are enabling resources, not permission to expand the grocery catalog.</div>
+      <h3>The three-shift depot</h3>
+      <div class="grid three">
+        <article class="card"><h3>Day Manager</h3><p>Owns the day-shift state of the depot and its active work.</p></article>
+        <article class="card"><h3>Swing Shift</h3><p>Carries work across the transition and maintains continuity between shifts.</p></article>
+        <article class="card"><h3>Night Manager</h3><p>Maintains the operation through the night cycle and leaves a legible next-shift state.</p></article>
+      </div>
+      <p>The specific job descriptions, quotas, staffing counts, recipes and transfer rules must come from the World Book source. This page preserves the three named roles without inventing a new staffing canon.</p>
+    </section>
+
+    <section id="zipper">
+      <h2>4. GERTECH Connected Zipper: the eight-step assembly relay</h2>
+      <p class="lead">The Zipper is the connective mechanism that lets the request reach its source, the work reach the table, and the checked result return.</p>
+      <p>The owner-supplied 4 November reference describes a virtual quantum assembly table in a pocket dimension, operating through a bank-teller pneumatic-capsule-like system. It connects the distributed work to one receiving/assembly environment. The named eight-step chain is preserved exactly:</p>
+      <div class="sequence">
+        <div><strong>01 · REQUEST</strong>The order or operation is called.</div>
+        <div><strong>02 · SOURCE</strong>The system identifies the source side.</div>
+        <div><strong>03 · RECEIVE</strong>The receiving side accepts the transaction.</div>
+        <div><strong>04 · CAPSULE</strong>The capsule relay carries the job or material.</div>
+        <div><strong>05 · TABLE</strong>The quantum assembly table hosts the work.</div>
+        <div><strong>06 · QC</strong>The result is checked.</div>
+        <div><strong>07 · RETURN</strong>The checked result is routed back.</div>
+        <div><strong>08 · CLOSE</strong>The transaction is closed.</div>
+      </div>
+      <p>The source report ties this system to <strong>Asteroid Farmers Union cultivation, TO DOG salvage, RAT logistics, and Meta visual QC</strong>. Those names are the cross-system connections to preserve. The page does not claim that every link is currently integrated in runtime code.</p>
+      <h3>What the film camera reveals</h3>
+      <p>The visual signature is a <strong>small gold GERTECH zipper seam with brass teeth</strong>. It is a precise reveal into the hidden operation, not a giant blue sky vortex. The seam allows the film to cross from the instant-facing view to the unseen work while retaining the sense that the same connected system continues on both sides.</p>
+      <div class="callout"><strong>Story function:</strong> The capsule is not a magic skip button. It is the visible courier of an actual process. The audience sees the request travel, the work happen, the result pass QC, and the checked item return.</div>
+      <p><strong>Preservation:</strong> The separate 74-scene × 7-second <code>ZIPPER.txt</code> production remains its own untouched work. Its total duration is 518 seconds, or 8 minutes 38 seconds. This Meatball Sub pitch does not renumber, rewrite, or replace any of those 74 scenes.</p>
+    </section>
+
+    <section id="clockwork">
+      <h2>5. Clockwork Backpack: the unseen in-between</h2>
+      <p>The owner-supplied Clockwork Backpack references describe the Lattice as the universal RPG inventory grid: the familiar generic squares that players recognize from games such as Star Wars RPGs, Skyrim, No Man's Sky, and Diablo. The inventory is the player's visible interface to objects, but the in-between reveals where an object goes and what happens to it.</p>
+      <p>The hidden interval is described as approximately thirty seconds of unseen work behind the flash. That interval is a storytelling and gameplay opportunity: workers receive the object or request, physically perform the job at the table, inspect it, and send it back. The item appearing in the inventory is the end of the transaction, not evidence that the labor never happened.</p>
+      <p>For a meatball sub, the player can switch into a view that follows the capsule and sees the production/assembly chain. For damaged or incomplete equipment, a related view can reveal the worker receiving the object and performing the repair. The precise operation must follow the relevant owner source; the meatball product chain and repair workflow are not to be collapsed into one universal recipe.</p>
+      <p>The roughly thirty-second interval is a source-described design beat, not a confirmed real-time timer or runtime implementation. Its exact duration and pacing can vary in adaptation only with owner approval and without altering the separate 74-scene ZIPPER master.</p>
+    </section>
+
+    <section id="game">
+      <h2>6. The game pitch: Skyrim + KOTOR + Fable, with the maker at the center</h2>
+      <p>READY MAKER ONE takes broad role-playing inspirations from three experiences while placing making, logistics, and persistent shared history at the center.</p>
+      <div class="grid three">
+        <article class="card"><h3>Skyrim lens</h3><p>Open-world discovery, natural-language requests, exploration, crafting and a world that rewards curiosity.</p><p class="small">The player speaks intent instead of selecting only from a fixed request menu.</p></article>
+        <article class="card"><h3>KOTOR lens</h3><p>Companions, dialogue, faction consequences, Star Forge logistics and consequential decisions.</p><p class="small">Clockwork Backpack / ZIPPER View lets the player enter the in-between and help the work happen.</p></article>
+        <article class="card"><h3>Fable lens</h3><p>Reputation, relationships, visible responses to behavior, and the long tail of player choices.</p><p class="small">Active work, hibernation and auto-completion can trade control and elapsed time for sector drift and other consequences.</p></article>
+      </div>
+      <h3>Language-driven Gear Seeding</h3>
+      <blockquote>“I'd like my Breast Plate, please.”</blockquote>
+      <p>The spoken sentence is an intent. It is not a cheat code that creates an item without cost. A proposed Gear Seeding flow is:</p>
+      <ol>
+        <li><strong>Intent:</strong> interpret the player's words and context.</li>
+        <li><strong>Seed:</strong> propose a gear design and its component requirements.</li>
+        <li><strong>Assemble:</strong> route approved work through the required makers and systems.</li>
+        <li><strong>Activate:</strong> register and equip the completed gear through the applicable game systems.</li>
+        <li><strong>Evolve:</strong> allow later repair, modification and improvement while retaining history.</li>
+      </ol>
+      <p>This five-stage cycle comes from the supplied proposed GitHub action. The exact locked status and meanings of the twelve breastplate stones shown in the splash art must be confirmed before they are encoded. The candidate labels reported in the handoff are Lineage, Language, Creation, Knowledge, Exploration, Construction, Protection, Transformation, Connection, Manufacturing, World Seed and Will. This page treats them as a proposed list, not locked canon.</p>
+      <h3>Djinn / LLM role-play</h3>
+      <p>The Djinn is the conversational face of the replicator: it can explain, negotiate, suggest a blueprint, ask a useful question, role-play a character, or help the player discover a manufacturing route. The system must still separate a fluent answer from a verified world action. The Djinn may propose; the player authorizes; the appropriate game system resolves and records.</p>
+      <h3>Creative play, active shifts, and hibernation</h3>
+      <p>Creative exploration lets the player imagine and preview. Active play lets the player work the three shifts and observe the production clock. Hibernation enables auto-completion or delegated work, but the hidden time cost still applies: elapsed time, relativistic sector drift, gear changes, and Framework Debt can make the world different when the player returns. This turns convenience into a strategic choice rather than a free skip.</p>
+      <p>The stated multi-engine direction names Godot 4, Unreal, Unity, and Web as intended representations of shared seed/data. That is a compatibility target in the handoff, not verified cross-engine runtime behavior. Existing universal standards and schema remain the governing contracts until a tested, additive extension is approved.</p>
+    </section>
+
+    <section id="memory">
+      <h2>7. Memory Ownership and Last-Build-as-Next-Boss</h2>
+      <p>The miner's second problem begins after the first success. He can request more automated hardware than he can responsibly maintain. When memory ownership is not deliberately assigned, the machines' histories, operating state and inherited build relationships become a source of conflict. A previous build can become the next boss: not because every machine is malicious, but because the maker has failed to account for what it remembers, what it controls, what resources it consumes, and what it can affect.</p>
+      <p>The six-axis framework introduces another kind of debt: opening access to a new framework brings dependencies and exposure. The supplied handoff also mentions six-way resource triage. These are related dramatic pressures but must remain distinct systems until the source definitions are read back. Do not invent the six triage categories or merge them into the Six-Axis Framework.</p>
+      <p>The World Bible anchors reported in the Gemini handoff include <strong>Tools, Not Magic; Literal-Code Comedy; Memory Ownership; Last-Build-as-Next-Boss; Six-Axis Framework Debt; Chariot of Creation &amp; Unified Agency; and Giggle &amp; Googles.</strong> The pitch uses these as named source anchors. It does not manufacture detailed mechanics for any anchor whose exact definition is not present in the supplied packet.</p>
+      <p>The reported truth gate is <strong>TRUTH = EVIDENCE AND VERIFIED</strong>. A character, Djinn, or machine can propose an explanation, but a world-state claim only becomes established after evidence and verification. The 555 Timer + T Flip-Flop is retained as a reported electronics/worldbuilding anchor; this pitch does not claim its full circuit behavior has been implemented.</p>
+    </section>
+
+    <section id="pilot">
+      <h2>8. Ten-second modular film pilot</h2>
+      <p>The supplied handoff proposes a ten-second modular pilot framing:</p>
+      <table>
+        <thead><tr><th>Time</th><th>Duration</th><th>Beat</th></tr></thead>
+        <tbody>
+          <tr><td>0.00–0.50s</td><td>0.50s</td><td>Incoming DNA / wormhole framing.</td></tr>
+          <tr><td>0.50–9.50s</td><td>9.00s</td><td>Story, action and dialogue.</td></tr>
+          <tr><td>9.50–10.00s</td><td>0.50s</td><td>Outgoing DNA / wormhole framing.</td></tr>
+        </tbody>
+      </table>
+      <p>This structure can introduce one tiny transaction: a request, a gold seam, the hidden workers, and the result. A complete pilot batch would need its own owner-approved scene list and QC. The choice to start with ten seconds remains an open decision in the supplied packet; this page records the proposal, not an authorization to produce the batch.</p>
+      <div class="notice"><strong>Separate protected production:</strong> The 74 × 7-second ZIPPER.txt master remains untouched. The ten-second pilot is a separate proposed modular output, not a replacement, re-cut, or renumbering of that work.</div>
+    </section>
+
+    <section id="canon">
+      <h2>9. Canon boundaries and implementation status</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Current treatment on this page</th></tr></thead>
+        <tbody>
+          <tr><td>Meatball Sub single-product line</td><td>Owner-supplied canon report from Page Two; preserved as the opening economy boundary.</td></tr>
+          <tr><td>Three-shift depot</td><td>Owner-supplied names; detailed duties not invented.</td></tr>
+          <tr><td>GERTECH eight-step Connected Zipper</td><td>Owner-supplied canon report; exact eight steps retained in order.</td></tr>
+          <tr><td>Clockwork Backpack / Lattice</td><td>Owner-supplied source report; treated as the inventory interface and hidden in-between.</td></tr>
+          <tr><td>74 × 7-second ZIPPER production</td><td>Preservation constraint; no source scenes changed.</td></tr>
+          <tr><td>Retired miner plot / hidden clock</td><td>Story treatment synthesized from the supplied handoff; protagonist identity unresolved.</td></tr>
+          <tr><td>12 breastplate stones</td><td>Candidate list only; not marked locked by this page.</td></tr>
+          <tr><td>10-second modular pilot</td><td>Proposed framing; owner decision pending.</td></tr>
+          <tr><td>Two JSON seeds</td><td>Recommended actions only; not created because the supplied packet says they are pending owner GO.</td></tr>
+          <tr><td>Godot gear_seeder / shift prototype</td><td>Recommended action only; not created or wired.</td></tr>
+          <tr><td>Cross-engine runtime compatibility</td><td>Target direction; not verified by this pitch.</td></tr>
+        </tbody>
+      </table>
+      <p>Drive's World Bible remains the controlling canon source. This GitHub article is a public-safe additive design page. It does not alter or outrank the World Bible, World Book Page Two, the Connected Zipper source, Clockwork Backpack files, the separate ZIPPER film treatment, existing universal schema, protected orders, or project-specific game baselines.</p>
+    </section>
+
+    <section id="prototype">
+      <h2>10. First playable proof: one honest sandwich</h2>
+      <p>The smallest convincing prototype is one complete, inspectable transaction, not a generic supermarket or a whole star empire.</p>
+      <ol>
+        <li>The player orders one meatball sub using natural language.</li>
+        <li>The Djinn converts the request into an itemized intent and explains the visible product-line requirements.</li>
+        <li>The depot shows which of the seven component groups are available, missing, in process, or awaiting QC.</li>
+        <li>The player can follow the three shifts and see unfinished work handed between them.</li>
+        <li>The GERTECH Connected Zipper transaction visibly progresses through REQUEST, SOURCE, RECEIVE, CAPSULE, TABLE, QC, RETURN and CLOSE.</li>
+        <li>The Clockwork Backpack view reveals the hidden interval and the workers performing the job.</li>
+        <li>The returned sub receives a persistent item/event identity through the applicable existing game contract.</li>
+        <li>The record distinguishes what the player requested, what the Djinn proposed, what the player authorized, what the world resolved, and what was actually verified.</li>
+      </ol>
+      <p>That single slice demonstrates whether the world can make one thing coherently. Only after the product loop works should the design add a second product, additional economy lines, or a larger fabrication network. The one-product boundary is an intentional test, not a limitation to be casually removed.</p>
+      <p>This proof order is an implementation suggestion, not a claim that TO WORLD's sibling projects are sequential development stages.</p>
+    </section>
+
+    <section id="sources">
+      <h2>11. Sources, provenance and Gemini readback points</h2>
+      <h3>Owner-supplied Gemini source report</h3>
+      <p><a href="https://docs.google.com/document/d/1bls8JVYHMcDyE3NxIeMhBhJJY_Gxvn2gnV38uHjIXwU/edit">READY MAKER ONE — MEATBALL SUB — Full Story, Game Pitch, ZIPPER Tie-In &amp; Chat Handoff (2026-12-27)</a>. Gemini reports that this draft is filed in Drive under <code>00_TO_WORLD_HANDOFF</code> and that the cited originals were left untouched. This GitHub session has not independently read back that document or the source files.</p>
+      <ul class="source-list">
+        <li><strong>World Book - Page Two - Meatball Sub Foundation</strong> — reported one-product-line economy and Day Manager / Swing Shift / Night Manager depot structure.</li>
+        <li><strong>GERTECH — CONNECTED ZIPPER REFERENCE — 2026-11-04</strong> — reported virtual quantum assembly table, bank-teller pneumatic capsule and eight-step transaction. <a href="https://docs.google.com/document/d/1ymWBkLpCUFKxxHcsjjVdhullaIW4eXbvVrpBZfsrXkY/edit">Open supplied Connected Zipper source link</a>.</li>
+        <li><strong>CLOCKWORK BACKPACK — INVENTORY ZIPPER</strong> and <strong>ZIPPER_UPDATED_2026-10-31_Sphere.txt</strong> — reported Lattice inventory grid and hidden in-between labor.</li>
+        <li><strong>FILM TREATMENT — ZIPPER / TESTA / THE MAN IN THE MOON</strong> — reported preservation constraint for the 74-scene × 7-second ZIPPER.txt master, small gold seam with brass teeth, no giant blue sky vortex, and Isekai Ryan as sole Tesla actor.</li>
+        <li><strong>WORLD BIBLE — GERTECH — Foundations, Growth, Nodes and Play</strong> — controlling source reported updated 27 December 2026. <a href="https://docs.google.com/document/d/1wiIjBtDvhunHwL7XHHaK-IFejjtd4SeIq-0z6vG7ofE/edit">Open World Bible</a>.</li>
+      </ul>
+      <h3>Related public GitHub foundations</h3>
+      <ul class="source-list">
+        <li><a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md">TO WORLD project map</a> — shared world and repository boundaries.</li>
+        <li><a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/PROJECT_OBJECTIVE.md">Priority Zero — READY MAKER ONE</a> — persistent player history and game-to-cinema objective.</li>
+        <li><a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/GAME_STANDARDS.md">Universal Game Standards</a> and <a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/UNIVERSAL_GAME_SCHEMA.json">Universal Game Schema</a> — existing data contracts; this page does not change them.</li>
+        <li><a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/canon/TO_DREAM_QIMOTE_FRAMEWORK.md">TO DREAM &amp; QIMOTE — Canon and Design Reference</a> — imagination, interpretation and playable expressions.</li>
+        <li><a href="https://github.com/IsekaiSensei/to-world-open-crew/pull/24">Shared-World Interaction Loop · PR #24</a> — separate draft PR; not the source of the Meatball Sub canon.</li>
+      </ul>
+      <h3>Review needed before implementation</h3>
+      <ul>
+        <li>Confirm the retired miner's callsign and whether this character is Isekai Ryan / Sensei or a separate character.</li>
+        <li>Confirm whether the 10-second modular pilot is the first film output.</li>
+        <li>Read back the exact twelve breastplate stone names and confirm their locked status before encoding them.</li>
+        <li>Read back the precise six-way resource triage and Memory Ownership rules before creating fields or behavior.</li>
+        <li>Map the proposed meatball product-line seed to the existing universal schema without inventing or duplicating fields.</li>
+        <li>Only after owner GO, create the two recommended JSON seed files and consider the minimal Godot prototype. Keep ORDERS.md and ZIPPER.txt untouched.</li>
+      </ul>
+    </section>
+
+    <section id="machine-record">
+      <h2>12. Machine-readable project record</h2>
+      <p>This article contains Schema.org JSON-LD in the document head and a project-specific JSON record in <code>#meatball-sub-machine-record</code>. The JSON is descriptive metadata for discovery and source/status parsing. It is not a runtime save file, item schema, Gear Seed, or authorization to execute a build.</p>
+      <p class="small">A machine reader should preserve the provenance labels and unresolved fields. Do not infer that every narrative detail is canon or that a design description is working software.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><a href="./index.html">TO WORLD Project Wiki</a> · <a href="./ready-maker-one.html">The Page Master and the Zippered World</a> · <a href="https://github.com/IsekaiSensei/chat.work.open.ai">Wiki repository</a></p>
+      <p>READY MAKER ONE — MEATBALL SUB · Additive design draft · 27 December 2026 · Public-safe reference · Original art and source files remain in their owning systems.</p>
+    </div>
+  </footer>
+</body>
+</html>
