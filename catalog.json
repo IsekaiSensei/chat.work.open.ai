@@ -1,0 +1,47 @@
+[
+  {
+    "title": "One Set. Infinite Forms.",
+    "project": "TO WORLD",
+    "shelf": "10-Second Reels",
+    "medium": "video",
+    "description": "A modular-cube sequence in which numbered galaxy cubes connect through matching faces and transform from a supercar to a starfighter, robot bunny, and lander. The closing phrase is “ONE SET. INFINITE FORMS.”",
+    "related": ["Persistent World Seed", "Modular construction", "Ferry Runner FR-001"],
+    "asset": "assets/modular-cube-reel.mov"
+  },
+  {
+    "title": "TO DOG — Technical Concepts (Draft 02)",
+    "project": "TO DOG",
+    "shelf": "World & Lore",
+    "medium": "image",
+    "description": "Technical concept material covering Light Spectrum fairies, Book and Pocket Space, Simple to Modular to GERTECH dog tiers, the 12-animal Zodiac Team, and the VR room.",
+    "related": ["Light Spectrum fairies", "Book and Pocket Space", "12-animal Zodiac Team"],
+    "asset": "assets/to-dog-technical-concepts.jpg"
+  },
+  {
+    "title": "TO WORLD — Ten Specialties",
+    "project": "TO WORLD",
+    "shelf": "Characters",
+    "medium": "image",
+    "description": "A science-fiction crew structure organized around The Persistent World Seed and its ten specialties.",
+    "related": ["The Persistent World Seed", "Crew structure", "READY MAKER ONE"],
+    "asset": "assets/to-world-ten-specialties.jpg"
+  },
+  {
+    "title": "Site 18 — Gold Lattice Orbital Ring",
+    "project": "TO WORLD",
+    "shelf": "World & Lore",
+    "medium": "image",
+    "description": "An orbital-ring concept featuring a purple crystal reactor core and harbor docks.",
+    "related": ["Site 18", "Gold lattice", "Orbital infrastructure"],
+    "asset": "assets/site-18-orbital-ring.jpg"
+  },
+  {
+    "title": "Ferry Runner FR-001",
+    "project": "READY MAKER ONE",
+    "shelf": "Ships & 3D Prints",
+    "medium": "image",
+    "description": "A modular craft design with exploded views, Ring Transform modes, 1:12 action-figure scale, and 3D-print assembly guides for the ship, turtle companion, and crew.",
+    "related": ["Ring Transform", "Turtle companion", "Modular 3D printing"],
+    "asset": "assets/ferry-runner-fr001.jpg"
+  }
+]

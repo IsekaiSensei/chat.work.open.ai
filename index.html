@@ -3,111 +3,565 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="TO WORLD project wiki: human-readable and machine-readable reference pages for the shared world and READY MAKER ONE.">
-  <meta name="theme-color" content="#101a24">
-  <meta property="og:title" content="TO WORLD Project Wiki">
-  <meta property="og:description" content="A reader-first, machine-readable index of TO WORLD and READY MAKER ONE project pages.">
-  <title>TO WORLD · Project Wiki</title>
+  <meta name="description" content="Explore TO WORLD: a persistent shared-world seed connecting characters, lore, ships, 3D-print designs, and short-form films.">
+  <meta name="theme-color" content="#10151f">
+  <meta property="og:title" content="TO WORLD — The Persistent World Seed">
+  <meta property="og:description" content="A browsable, machine-readable collection of TO WORLD lore, design, characters, ships, prints, and reels.">
+  <meta property="og:type" content="website">
+  <title>TO WORLD — The Persistent World Seed</title>
   <style>
-    :root{color-scheme:dark;--bg:#0b1420;--panel:#142432;--ink:#edf4f7;--muted:#b6c5ce;--line:#385366;--gold:#e8c27d;--blue:#75d5f5;--max:980px}
-    *{box-sizing:border-box}
-    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#20384d 0,transparent 42%),var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
-    a{color:var(--blue);text-underline-offset:3px}
-    a:hover,a:focus-visible{color:#fff}
-    .wrap{width:min(var(--max),calc(100% - 36px));margin:auto}
-    header{padding:60px 0 38px;border-bottom:1px solid var(--line)}
-    .eyebrow{color:var(--gold);font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
-    h1{font-size:clamp(2.4rem,7vw,4.8rem);letter-spacing:-.055em;line-height:1;margin:12px 0}
-    .lead{font-size:1.15rem;max-width:780px;color:#dce8ed}
-    main{padding:38px 0 64px}
-    h2{font-size:1.45rem;margin:0 0 14px}
-    .note{color:var(--muted);max-width:820px}
-    .pages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0 36px}
-    article{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;min-width:0}
-    .type{font-size:.73rem;color:var(--gold);font-weight:800;letter-spacing:.12em;text-transform:uppercase}
-    h3{font-size:1.18rem;margin:8px 0}
-    article p{color:var(--muted);margin:0 0 14px}
-    .links{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:18px}
-    .status{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 9px;font-size:.76rem;color:var(--muted)}
-    footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--muted);font-size:.85rem}
-    @media(max-width:650px){.pages{grid-template-columns:1fr}header{padding:44px 0 30px}}
+    :root {
+      color-scheme: dark;
+      --page: #10151f;
+      --surface: #192332;
+      --surface-raised: #202d40;
+      --text: #eef3f8;
+      --muted: #b7c3d1;
+      --line: #3b4b60;
+      --accent: #d5b77b;
+      --accent-ink: #1b1b1b;
+      --link: #a9d7f2;
+      --content: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 82% 0%, rgba(75, 103, 139, .28), transparent 42%),
+        var(--page);
+      color: var(--text);
+      font: 16px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    a { color: var(--link); text-underline-offset: 3px; }
+    a:hover, a:focus-visible { color: #fff; }
+
+    button, input { font: inherit; }
+
+    button:focus-visible, input:focus-visible, a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .shell {
+      width: min(var(--content), calc(100% - 36px));
+      margin-inline: auto;
+    }
+
+    .masthead {
+      padding: clamp(42px, 8vw, 82px) 0 38px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 900px;
+      margin: 0;
+      font-size: clamp(2.35rem, 7vw, 5rem);
+      line-height: .98;
+      letter-spacing: -.055em;
+    }
+
+    .intro {
+      max-width: 790px;
+      margin: 22px 0 0;
+      color: var(--muted);
+      font-size: clamp(1.04rem, 2vw, 1.2rem);
+    }
+
+    main { padding: 34px 0 70px; }
+
+    .browse-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 22px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.35rem, 3vw, 1.8rem);
+      letter-spacing: -.025em;
+    }
+
+    .count {
+      flex: 0 0 auto;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    .tools {
+      display: grid;
+      grid-template-columns: minmax(220px, 1fr);
+      gap: 14px;
+      margin: 20px 0 24px;
+    }
+
+    .search-label {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--muted);
+      font-size: .9rem;
+      font-weight: 650;
+    }
+
+    .search {
+      width: 100%;
+      min-height: 48px;
+      padding: 11px 14px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      background: #0d1520;
+      color: var(--text);
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin: 0 0 26px;
+      padding: 0;
+      border: 0;
+    }
+
+    .filter {
+      min-height: 40px;
+      padding: 8px 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .filter[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 750;
+    }
+
+    .catalog {
+      display: grid;
+      grid-template-columns: repeat( auto-fit, minmax(min(100%, 270px), 1fr) );
+      gap: 18px;
+    }
+
+    .entry {
+      min-width: 0;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: var(--surface);
+    }
+
+    .preview {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      padding: 0;
+      border: 0;
+      background: #0b111a;
+      color: var(--text);
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .preview img, .preview video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .asset-fallback {
+      display: grid;
+      width: 100%;
+      height: 100%;
+      place-items: center;
+      padding: 22px;
+      color: var(--muted);
+      text-align: center;
+      font-size: .9rem;
+    }
+
+    .entry-copy { padding: 18px 19px 20px; }
+
+    .shelf-name {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: .73rem;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    h3 {
+      margin: 0 0 5px;
+      font-size: 1.18rem;
+      line-height: 1.3;
+    }
+
+    .project-name {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: .87rem;
+    }
+
+    .description {
+      margin: 0;
+      color: #d3dde7;
+      font-size: .96rem;
+    }
+
+    .related {
+      margin: 13px 0 0;
+      padding-top: 11px;
+      border-top: 1px solid rgba(183, 195, 209, .18);
+      color: var(--muted);
+      font-size: .82rem;
+    }
+
+    .empty, .load-error {
+      margin: 22px 0;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      color: var(--muted);
+      background: var(--surface);
+    }
+
+    [hidden] { display: none !important; }
+
+    footer {
+      padding: 22px 0 34px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .86rem;
+    }
+
+    dialog {
+      width: min(920px, calc(100% - 28px));
+      max-width: 920px;
+      max-height: 90vh;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #101823;
+      color: var(--text);
+    }
+
+    dialog::backdrop { background: rgba(0, 0, 0, .82); }
+
+    .viewer-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+
+    .viewer-title { margin: 0; font-size: 1rem; }
+
+    .close-viewer {
+      padding: 7px 12px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--surface-raised);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .viewer-media {
+      display: grid;
+      min-height: 180px;
+      max-height: calc(90vh - 105px);
+      place-items: center;
+      overflow: auto;
+      background: #080d14;
+      border-radius: 8px;
+    }
+
+    .viewer-media img, .viewer-media video {
+      display: block;
+      max-width: 100%;
+      max-height: calc(90vh - 120px);
+      object-fit: contain;
+    }
+
+    @media (min-width: 760px) {
+      .tools { grid-template-columns: minmax(240px, 620px); }
+    }
+
+    @media (max-width: 560px) {
+      .shell { width: min(100% - 26px, var(--content)); }
+      .browse-head { align-items: start; flex-direction: column; gap: 4px; }
+      .preview { aspect-ratio: 4 / 3; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
   </style>
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"CollectionPage",
-    "name":"TO WORLD Project Wiki",
-    "description":"Human-readable and machine-readable index of public-safe TO WORLD and READY MAKER ONE project reference pages.",
-    "inLanguage":"en",
-    "hasPart":[
-      {
-        "@type":"WebPage",
-        "name":"READY MAKER ONE — MEATBALL SUB: The Hidden Clock",
-        "url":"./meatball-sub.html",
-        "description":"One product line, the hidden production clock, three-shift depot, GERTECH eight-step Connected Zipper, Clockwork Backpack, Memory Ownership, and the meatball-sub game and film pitch."
-      },
-      {
-        "@type":"WebPage",
-        "name":"READY MAKER ONE — The Page Master and the Zippered World",
-        "url":"./ready-maker-one.html",
-        "description":"Story and game pitch covering the Page Master, language-driven Gear Seeding, the GERTECH Zipper, AI Djinn role-play, replicators, Star Forges, real-world making, and cinema."
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "TO WORLD — The Persistent World Seed",
+    "description": "A browsable collection of TO WORLD characters, world lore, ships, 3D-print designs, and short-form reels.",
+    "inLanguage": "en",
+    "mainEntity": {
+      "@type": "DataCatalog",
+      "name": "TO WORLD public creative catalogue",
+      "dataset": {
+        "@type": "Dataset",
+        "name": "TO WORLD catalogue",
+        "distribution": {
+          "@type": "DataDownload",
+          "contentUrl": "./catalog.json",
+          "encodingFormat": "application/json"
+        }
       }
-    ]
+    }
   }
   </script>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <div class="eyebrow">TO WORLD · Public project reference</div>
-      <h1>Project Wiki</h1>
-      <p class="lead">A reader-first index for people and machines. Each page identifies its scope, sources, provenance, open questions, and whether it describes a design or a verified implementation.</p>
+  <header class="masthead">
+    <div class="shell">
+      <p class="eyebrow">One seed · One shared world</p>
+      <h1>TO WORLD — The Persistent World Seed</h1>
+      <p class="intro">Explore the connected creative world through its characters, lore, ships, 3D-print designs, and short-form reels. This catalogue is built for people to browse and for machines to discover and index.</p>
     </div>
   </header>
-  <main class="wrap">
-    <section aria-labelledby="pages-heading">
-      <h2 id="pages-heading">Project pages</h2>
-      <p class="note">This site is a curated reading surface, not a replacement for the controlling World Bible or the full project repositories. Public pages link to their owning technical and canon sources.</p>
-      <div class="pages">
-        <article>
-          <div class="type">Story · Film treatment · Economy &amp; game systems</div>
-          <h3><a href="./meatball-sub.html">READY MAKER ONE — MEATBALL SUB: The Hidden Clock</a></h3>
-          <p>One product line becomes a complete off-world supply chain. Includes the three-shift depot, GERTECH Connected Zipper, Clockwork Backpack, LLM Replicator, hibernation and Memory Ownership story arc.</p>
-          <span class="status">Additive draft · Drive source readback pending · No implementation claim</span>
-          <div class="links"><a href="./meatball-sub.html">Read the page ↗</a></div>
-        </article>
-        <article>
-          <div class="type">Story · Game design · Narrative architecture</div>
-          <h3><a href="./ready-maker-one.html">READY MAKER ONE — The Page Master and the Zippered World</a></h3>
-          <p>The Drift Inheritance: GEN-18 Aaron, the Page Master, language-driven Gear Seeding, the GERTECH Zipper relay, AI Djinns, Fairy ships, spaceship replicators, Star Forges, real-world making, and the game-to-cinema bridge.</p>
-          <span class="status">Draft for owner review · Not an implementation claim</span>
-          <div class="links"><a href="./ready-maker-one.html">Read the page ↗</a></div>
-        </article>
+
+  <main class="shell">
+    <section aria-labelledby="browse-title">
+      <div class="browse-head">
+        <h2 id="browse-title">Explore the collection</h2>
+        <p class="count" id="result-count" aria-live="polite">Loading collection…</p>
       </div>
-    </section>
-    <section aria-labelledby="source-heading">
-      <h2 id="source-heading">Owning project sources</h2>
-      <p class="note">The shared-world project map, long-term READY MAKER ONE objective, QIMOTE framework, universal data contracts, and draft shared-world interaction loop remain in the canonical TO WORLD collaboration repository.</p>
-      <div class="links">
-        <a href="https://github.com/IsekaiSensei/to-world-open-crew">TO WORLD source repository ↗</a>
-        <a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md">Project map ↗</a>
-        <a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/PROJECT_OBJECTIVE.md">READY MAKER ONE objective ↗</a>
-        <a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/canon/TO_DREAM_QIMOTE_FRAMEWORK.md">TO DREAM &amp; QIMOTE ↗</a>
-        <a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/GAME_STANDARDS.md">Universal Game Standards ↗</a>
-        <a href="https://github.com/IsekaiSensei/to-world-open-crew/pull/24">Shared-world interaction loop · PR #24 ↗</a>
+
+      <div class="tools">
+        <div>
+          <label class="search-label" for="catalog-search">Search titles, projects, and descriptions</label>
+          <input class="search" id="catalog-search" type="search" placeholder="Search the TO WORLD collection" autocomplete="off">
+        </div>
       </div>
-    </section>
-    <section aria-labelledby="reading-heading">
-      <h2 id="reading-heading">Reading and machine-use notes</h2>
-      <ul class="note">
-        <li>HTML headings and links are the human reading structure.</li>
-        <li>Schema.org JSON-LD describes this collection and its project pages.</li>
-        <li>Individual pages may contain embedded JSON design records with provenance and status metadata.</li>
-        <li>Design proposals are not canon approval, runtime code, physical proof, or deployment verification.</li>
-        <li>TO WORLD remains the shared world seed; READY MAKER ONE is a connected MMORPG and film project, not a replacement name for TO WORLD.</li>
-      </ul>
+
+      <nav class="filters" id="shelf-filters" aria-label="Filter collection by shelf">
+        <button class="filter" type="button" data-shelf="All" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-shelf="Characters" aria-pressed="false">Characters</button>
+        <button class="filter" type="button" data-shelf="World &amp; Lore" aria-pressed="false">World &amp; Lore</button>
+        <button class="filter" type="button" data-shelf="Ships &amp; 3D Prints" aria-pressed="false">Ships &amp; 3D Prints</button>
+        <button class="filter" type="button" data-shelf="10-Second Reels" aria-pressed="false">10-Second Reels</button>
+      </nav>
+
+      <div class="catalog" id="catalog" aria-live="polite" aria-busy="true"></div>
+      <p class="empty" id="empty-results" hidden>No entries match this search. Try another term or shelf.</p>
+      <p class="load-error" id="load-error" hidden>The catalogue could not be loaded. Check that catalog.json is available beside this page.</p>
     </section>
   </main>
-  <footer><div class="wrap">TO WORLD Project Wiki · Reader-first HTML · Machine-readable metadata · Public-safe curated references</div></footer>
+
+  <footer>
+    <div class="shell">TO WORLD · The Persistent World Seed</div>
+  </footer>
+
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-bar">
+      <h2 class="viewer-title" id="viewer-title">Preview</h2>
+      <form method="dialog"><button class="close-viewer" type="submit">Close</button></form>
+    </div>
+    <div class="viewer-media" id="viewer-media"></div>
+  </dialog>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const fields = ["title", "project", "shelf", "medium", "description", "related", "asset"];
+      const shelves = new Set(["Characters", "World & Lore", "Ships & 3D Prints", "10-Second Reels"]);
+      const catalogNode = document.querySelector("#catalog");
+      const countNode = document.querySelector("#result-count");
+      const searchNode = document.querySelector("#catalog-search");
+      const emptyNode = document.querySelector("#empty-results");
+      const errorNode = document.querySelector("#load-error");
+      const filterButtons = [...document.querySelectorAll("[data-shelf]")];
+      const viewer = document.querySelector("#viewer");
+      const viewerTitle = document.querySelector("#viewer-title");
+      const viewerMedia = document.querySelector("#viewer-media");
+
+      let entries = [];
+      let activeShelf = "All";
+
+      function isValidEntry(entry) {
+        if (!entry || typeof entry !== "object" || Array.isArray(entry)) return false;
+        const keys = Object.keys(entry).sort();
+        const expected = [...fields].sort();
+        if (keys.length !== expected.length || !keys.every((key, index) => key === expected[index])) return false;
+
+        return (
+          typeof entry.title === "string" &&
+          typeof entry.project === "string" &&
+          shelves.has(entry.shelf) &&
+          (entry.medium === "image" || entry.medium === "video") &&
+          typeof entry.description === "string" &&
+          Array.isArray(entry.related) &&
+          entry.related.every((item) => typeof item === "string") &&
+          typeof entry.asset === "string" &&
+          /^assets\/[A-Za-z0-9._/-]+$/.test(entry.asset) &&
+          !entry.asset.split("/").includes("..")
+        );
+      }
+
+      function createFallback(message) {
+        const fallback = document.createElement("span");
+        fallback.className = "asset-fallback";
+        fallback.textContent = message;
+        return fallback;
+      }
+
+      function makeMedia(entry, preview = true) {
+        const media = entry.medium === "video"
+          ? document.createElement("video")
+          : document.createElement("img");
+
+        media.src = entry.asset;
+        if (entry.medium === "video") {
+          media.preload = preview ? "metadata" : "auto";
+          media.playsInline = true;
+          if (preview) media.muted = true;
+          else media.controls = true;
+        } else {
+          media.alt = entry.title;
+          if (preview) media.loading = "lazy";
+        }
+
+        media.addEventListener("error", () => {
+          const parent = media.parentElement;
+          if (!parent) return;
+          media.remove();
+          parent.append(createFallback("Local media is not available at this path yet."));
+        }, { once: true });
+
+        return media;
+      }
+
+      function openViewer(entry) {
+        viewerTitle.textContent = entry.title;
+        viewerMedia.replaceChildren(makeMedia(entry, false));
+        if (typeof viewer.showModal === "function") viewer.showModal();
+      }
+
+      function createCard(entry) {
+        const article = document.createElement("article");
+        article.className = "entry";
+
+        const preview = document.createElement("button");
+        preview.className = "preview";
+        preview.type = "button";
+        preview.setAttribute("aria-label", "Open preview: " + entry.title);
+        preview.append(makeMedia(entry, true));
+        preview.addEventListener("click", () => openViewer(entry));
+
+        const copy = document.createElement("div");
+        copy.className = "entry-copy";
+
+        const shelf = document.createElement("p");
+        shelf.className = "shelf-name";
+        shelf.textContent = entry.shelf;
+
+        const heading = document.createElement("h3");
+        heading.textContent = entry.title;
+
+        const project = document.createElement("p");
+        project.className = "project-name";
+        project.textContent = entry.project;
+
+        const description = document.createElement("p");
+        description.className = "description";
+        description.textContent = entry.description;
+
+        copy.append(shelf, heading, project, description);
+
+        if (entry.related.length) {
+          const related = document.createElement("p");
+          related.className = "related";
+          related.textContent = "Related: " + entry.related.join(" · ");
+          copy.append(related);
+        }
+
+        article.append(preview, copy);
+        return article;
+      }
+
+      function render() {
+        const query = searchNode.value.trim().toLocaleLowerCase();
+        const visible = entries.filter((entry) => {
+          const matchesShelf = activeShelf === "All" || entry.shelf === activeShelf;
+          const searchable = [
+            entry.title,
+            entry.project,
+            entry.shelf,
+            entry.description,
+            ...entry.related
+          ].join(" ").toLocaleLowerCase();
+          return matchesShelf && searchable.includes(query);
+        });
+
+        catalogNode.replaceChildren(...visible.map(createCard));
+        countNode.textContent = visible.length + (visible.length === 1 ? " entry" : " entries");
+        emptyNode.hidden = visible.length !== 0;
+      }
+
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          activeShelf = button.dataset.shelf;
+          filterButtons.forEach((item) => {
+            item.setAttribute("aria-pressed", String(item === button));
+          });
+          render();
+        });
+      });
+
+      searchNode.addEventListener("input", render);
+
+      viewer.addEventListener("close", () => viewerMedia.replaceChildren());
+
+      fetch("./catalog.json", { headers: { "Accept": "application/json" } })
+        .then((response) => {
+          if (!response.ok) throw new Error("Catalogue request failed: " + response.status);
+          return response.json();
+        })
+        .then((data) => {
+          if (!Array.isArray(data) || !data.every(isValidEntry)) {
+            throw new Error("Catalogue structure did not match the expected fields.");
+          }
+          entries = data;
+          catalogNode.setAttribute("aria-busy", "false");
+          render();
+        })
+        .catch(() => {
+          catalogNode.setAttribute("aria-busy", "false");
+          errorNode.hidden = false;
+          countNode.textContent = "Collection unavailable";
+        });
+    })();
+  </script>
 </body>
 </html>
